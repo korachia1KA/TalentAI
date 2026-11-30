@@ -1,0 +1,68 @@
+.btn-primary {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--color-tab-teal);
+  color: var(--color-white);
+  border: none;
+  padding: 12px 22px;
+  border-radius: var(--radius-stamp);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--color-tab-teal-dark);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: transparent;
+  color: var(--color-ink);
+  border: 1px solid var(--color-line);
+  padding: 11px 20px;
+  border-radius: var(--radius-stamp);
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-tab-teal);
+  color: var(--color-tab-teal);
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-ink-soft);
+}
+
+input, select, textarea {
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-stamp);
+  padding: 10px 12px;
+  background: var(--color-white);
+  color: var(--color-ink);
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--color-tab-teal);
+}

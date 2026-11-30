@@ -1,0 +1,27 @@
+.card {
+  position: relative;
+  background: var(--color-paper-raised);
+  border: var(--border-width) solid var(--color-line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  margin-top: 14px;
+}
+
+.card__tab {
+  position: absolute;
+  top: -13px;
+  left: 20px;
+  background: var(--color-tab-teal);
+  color: var(--color-white);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 2px 2px 0 0;
+}
+
+.card__body {
+  padding: 24px;
+}

@@ -1,0 +1,78 @@
+{
+    "all_models_results": {
+        "Logistic Regression": {
+            "Accuracy": 0.8291666666666667,
+            "Precision": 0.9390547263681592,
+            "Recall": 0.8287596048298573,
+            "F1-score": 0.880466472303207,
+            "ROC-AUC": 0.9088495474382688
+        },
+        "Random Forest": {
+            "Accuracy": 0.8725,
+            "Precision": 0.8701171875,
+            "Recall": 0.9780461031833151,
+            "F1-score": 0.9209302325581395,
+            "ROC-AUC": 0.9460135445667903
+        },
+        "XGBoost": {
+            "Accuracy": 0.8775,
+            "Precision": 0.8913934426229508,
+            "Recall": 0.9549945115257958,
+            "F1-score": 0.9220985691573926,
+            "ROC-AUC": 0.9569658043368443
+        },
+        "LightGBM": {
+            "Accuracy": 0.8891666666666667,
+            "Precision": 0.9523255813953488,
+            "Recall": 0.8990120746432492,
+            "F1-score": 0.924901185770751,
+            "ROC-AUC": 0.9581660519828775
+        },
+        "CatBoost": {
+            "Accuracy": 0.8875,
+            "Precision": 0.9641148325358851,
+            "Recall": 0.884742041712404,
+            "F1-score": 0.9227246708643388,
+            "ROC-AUC": 0.9617629966689328
+        }
+    },
+    "dataset_shape": [
+        6000,
+        25
+    ],
+    "features_count": 593,
+    "train_size": 4800,
+    "test_size": 1200,
+    "class_distribution": {
+        "1": 4553,
+        "0": 1447
+    },
+    "numeric_features": [
+        "experience_years",
+        "job_experience_required",
+        "education_encoded",
+        "skills_jaccard",
+        "skills_overlap",
+        "experience_gap",
+        "num_projects",
+        "has_certification",
+        "resume_length",
+        "job_desc_length"
+    ],
+    "tfidf_features_count": 577,
+    "job_roles": [
+        "role_Backend Developer",
+        "role_Data Analyst",
+        "role_Data Scientist",
+        "role_Frontend Developer",
+        "role_ML Engineer",
+        "role_Software Engineer"
+    ],
+    "tfidf_max_features": 3000,
+    "tfidf_ngram_range": [
+        1,
+        2
+    ],
+    "tfidf_min_df": 2,
+    "tfidf_max_df": 0.95
+}

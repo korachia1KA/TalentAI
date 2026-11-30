@@ -1,0 +1,155 @@
+.detail-page__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.detail-page__grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-top: 20px;
+}
+
+@media (max-width: 860px) {
+  .detail-page__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.analyse-score {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+}
+
+.analyse-score__details {
+  flex: 1;
+}
+
+.analyse-score__justification {
+  font-size: 14px;
+  color: var(--color-ink-soft);
+  margin-top: 0;
+}
+
+.competences-grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 12px;
+}
+
+.competences-liste {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.competences-liste li {
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: var(--radius-stamp);
+  width: fit-content;
+}
+
+.competences-liste--ok li {
+  background: rgba(47, 110, 69, 0.1);
+  color: var(--color-stamp-green);
+}
+
+.competences-liste--manquant li {
+  background: rgba(165, 64, 47, 0.08);
+  color: var(--color-stamp-red);
+}
+
+.analyse-en-attente {
+  color: var(--color-ink-soft);
+  font-style: italic;
+  margin: 0;
+}
+
+.profil-synthese {
+  color: var(--color-ink-soft);
+  font-size: 14px;
+}
+
+.softskills-liste {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.softskill-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  padding: 5px 10px;
+  border-radius: 12px;
+}
+
+.guide-section {
+  margin-bottom: 18px;
+}
+
+.guide-section h3, .guide-section-split h3 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.guide-section ul, .guide-section-split ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: var(--color-ink-soft);
+}
+
+.guide-section-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.actions-statut {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notes-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.notes-vide {
+  color: var(--color-ink-soft);
+  font-size: 13px;
+  font-style: italic;
+  margin: 0;
+}
+
+.note-item {
+  border-left: 3px solid var(--color-tab-teal);
+  padding: 6px 12px;
+  background: var(--color-paper);
+}
+
+.note-item p {
+  margin: 0 0 4px;
+  font-size: 13px;
+}
+
+.detail-page__col-side textarea {
+  width: 100%;
+  font-family: var(--font-body);
+  resize: vertical;
+}

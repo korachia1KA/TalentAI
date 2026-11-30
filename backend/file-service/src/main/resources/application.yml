@@ -1,0 +1,91 @@
+# file-service/src/main/resources/application.yml
+
+spring:
+  application:
+    name: file-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/file_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 300000
+      keepalive-time: 60000
+      leak-detection-threshold: 60000
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    # ✅ Désactiver open-in-view
+    open-in-view: false
+    properties:
+      hibernate:
+        # ✅ Supprimer la déclaration explicite du dialecte
+        # dialect: org.hibernate.dialect.PostgreSQLDialect  # Supprimé
+        format_sql: true
+
+  # ✅ Configuration multipart augmentée
+  servlet:
+    multipart:
+      max-file-size: 200MB
+      max-request-size: 200MB
+      enabled: true
+      file-size-threshold: 2MB
+      location: ${java.io.tmpdir}
+
+  # ✅ Désactiver X-Frame-Options
+  security:
+    headers:
+      frame-options: SAMEORIGIN
+
+server:
+  port: 8084
+  base-url: ${BASE_URL:http://localhost:8084}
+  tomcat:
+    connection-timeout: 180000
+    keep-alive-timeout: 180000
+    # ✅ Augmenté à 200MB
+    max-swallow-size: 200MB
+    max-http-form-post-size: 200MB
+    threads:
+      max: 10
+      min-spare: 5
+  servlet:
+    session:
+      cookie:
+        same-site: none
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+storage:
+  location: C:/uploads
+  use-imgbb: ${USE_IMGBB:true}
+
+# ImgBB Configuration
+imgbb:
+  api:
+    key: ${IMGBB_API_KEY:03d5fdc31dbe8d90d42aa859813c8a07}
+    url: https://api.imgbb.com/1/upload
+    expiration: 3600
+
+# Kafka Topics
+kafka:
+  topics:
+    file-upload: file.uploaded
+    file-delete: file.deleted
+    file-error: file.error
+
+logging:
+  level:
+    com.talentai.file: DEBUG
+    org.springframework.kafka: DEBUG
+    # ✅ Ajouter pour voir les erreurs d'upload
+    org.springframework.web.multipart: DEBUG
+    org.springframework.web: DEBUG

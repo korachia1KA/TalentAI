@@ -1,0 +1,76 @@
+.preferences-page {
+  max-width: 780px;
+}
+
+.preferences-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.preferences-table th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-ink-soft);
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.preferences-table td {
+  padding: 10px;
+  border-bottom: 1px solid var(--color-line);
+  font-size: 13px;
+}
+
+.preferences-table td:not(:first-child) {
+  text-align: center;
+}
+
+.preferences-table input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-tab-teal);
+  cursor: pointer;
+}
+
+.preferences-plage-intro {
+  font-size: 13px;
+  color: var(--color-ink-soft);
+  margin-top: 0;
+}
+
+.plages-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.plage-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-stamp);
+  padding: 8px 14px;
+}
+
+.plage-item__supprimer {
+  background: transparent;
+  border: none;
+  color: var(--color-stamp-red);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.ajouter-plage {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+}

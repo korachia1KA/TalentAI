@@ -1,0 +1,46 @@
+### 1. Upload d'un CV valide (attendu : 201)
+POST http://localhost:8084/api/v1/files
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJyb2xlIjoiQ0FORElEQVQifQ.MLLusfICVegEwt9k1I99Y_rm6mzkUnswBkT0qqbZPXg
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+
+--WebAppBoundary
+Content-Disposition: form-data; name="file"; filename="cv.pdf"
+Content-Type: application/pdf
+
+< C:/Users/ASUS/Downloads/cv.pdf
+--WebAppBoundary
+Content-Disposition: form-data; name="typeFichier"
+
+CV
+--WebAppBoundary
+Content-Disposition: form-data; name="proprietaireId"
+
+11111111-1111-1111-1111-111111111111
+--WebAppBoundary--
+
+### 2. Upload sans token (attendu : 403)
+POST http://localhost:8084/api/v1/files
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+
+--WebAppBoundary
+Content-Disposition: form-data; name="file"; filename="cv.pdf"
+Content-Type: application/pdf
+
+< C:/Users/ASUS/Downloads/cv.pdf
+--WebAppBoundary
+Content-Disposition: form-data; name="typeFichier"
+
+CV
+--WebAppBoundary
+Content-Disposition: form-data; name="proprietaireId"
+
+11111111-1111-1111-1111-111111111111
+--WebAppBoundary--
+
+### 3. Lister les fichiers (attendu : 200)
+GET http://localhost:8084/api/v1/files?proprietaireId=11111111-1111-1111-1111-111111111111
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJyb2xlIjoiQ0FORElEQVQifQ.MLLusfICVegEwt9k1I99Y_rm6mzkUnswBkT0qqbZPXg
+
+### 4. Fichier inexistant (attendu : 404)
+GET http://localhost:8084/api/v1/files/00000000-0000-0000-0000-000000000000
+Authorization: Bearer TON_TOKEN

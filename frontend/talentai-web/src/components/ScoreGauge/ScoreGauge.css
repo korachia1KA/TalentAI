@@ -1,0 +1,50 @@
+.score-gauge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 160px;
+}
+
+.score-gauge__svg {
+  width: 140px;
+  height: 140px;
+  transform: rotate(-90deg);
+}
+
+.score-gauge__track {
+  fill: none;
+  stroke: var(--color-line);
+  stroke-width: 6;
+}
+
+.score-gauge__value {
+  fill: none;
+  stroke-width: 6;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.6s ease;
+}
+
+.score-gauge__number {
+  transform: rotate(90deg);
+  transform-box: fill-box;
+  transform-origin: center;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  fill: var(--color-ink);
+}
+
+.score-gauge__percent {
+  transform: rotate(90deg);
+  transform-box: fill-box;
+  transform-origin: center;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  fill: var(--color-ink-soft);
+}
+
+.score-gauge__label {
+  text-align: center;
+  margin: 0;
+}

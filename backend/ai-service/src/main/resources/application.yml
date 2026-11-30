@@ -1,0 +1,157 @@
+# ai-service/src/main/resources/application.yml
+
+server:
+  port: 8085
+  tomcat:
+    connection-timeout: 180000
+    keep-alive-timeout: 180000
+    # ✅ Augmenté à 200MB pour les gros fichiers
+    max-swallow-size: 200MB
+    threads:
+      max: 4
+      min-spare: 2
+
+spring:
+  application:
+    name: ai-service
+
+  web:
+    client:
+      timeout: 180000
+
+  # ✅ Configuration multipart augmentée pour les gros fichiers
+  servlet:
+    multipart:
+      max-file-size: 200MB
+      max-request-size: 200MB
+      enabled: true
+      file-size-threshold: 2MB
+      location: ${java.io.tmpdir}
+
+  ai:
+    ollama:
+      base-url: ${OLLAMA_HOST:http://localhost:11434}
+      chat:
+        options:
+          model: llama3.2:latest
+          temperature: 0.1
+          top-p: 0.85
+          max-tokens: 8192
+          num-ctx: 8192
+          num-predict: 8192
+      embedding:
+        enabled: true
+        model: nomic-embed-text
+
+  # ============================================================
+  # BASE DE DONNÉES AVEC PGVector
+  # ============================================================
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ai_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 2
+      connection-timeout: 30000
+      idle-timeout: 300000
+      keepalive-time: 60000
+      leak-detection-threshold: 60000
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    # ✅ Désactiver open-in-view pour éviter les problèmes
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: false
+        # ✅ Supprimer la déclaration explicite du dialecte
+        # dialect: org.hibernate.dialect.PostgreSQLDialect  # Supprimé
+        jdbc:
+          batch_size: 10
+        order_inserts: true
+        order_updates: true
+
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+      properties:
+        spring.json.type.mapping: "aiAnalysis:com.talentai.ai.analysis.event.AIAnalysisCompletedEvent"
+# ============================================================
+# SERVICES EXTERNES
+# ============================================================
+services:
+  file-service:
+    url: ${FILE_SERVICE_URL:http://localhost:8084}
+
+# ============================================================
+# STOCKAGE
+# ============================================================
+storage:
+  location: C:/uploads
+
+# ============================================================
+# APP CONFIGURATION OPTIMISÉE
+# ============================================================
+app:
+  # ========== RAG (Activé avec PGVector) ==========
+  rag:
+    enabled: true
+    embedding-model: nomic-embed-text
+    chunk-size: 800
+    chunk-overlap: 150
+    top-k: 3
+    similarity-threshold: 0.7
+    use-cache: true
+
+  # ========== MCP (Activé - léger) ==========
+  mcp:
+    enabled: true
+    context-window: 2048
+    max-history: 5
+
+  # ========== AGENTIC (Activé - cœur) ==========
+  agentic:
+    max-iterations: 3
+    temperature: 0.1
+    use-parallel: false
+    timeout: 120000
+
+  # ========== FINE-TUNING (Optionnel) ==========
+  fine-tuning:
+    enabled: true
+    data-path: ./data/training
+    model-name: llama3.2:latest-finetuned
+    epochs: 3
+    batch-size: 4
+    active: false
+
+# ============================================================
+# LOGGING (Minimal pour la vitesse)
+# ============================================================
+logging:
+  level:
+    org.springframework.ai: WARN
+    com.talentai.ai: INFO
+    dev.langchain4j: WARN
+    org.hibernate.SQL: WARN
+  pattern:
+    console: "%d{HH:mm:ss.SSS} - %msg%n"
+
+# ============================================================
+# MANAGEMENT
+# ============================================================
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when-authorized

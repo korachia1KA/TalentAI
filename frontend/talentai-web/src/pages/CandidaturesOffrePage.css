@@ -1,0 +1,73 @@
+.candidatures-offre__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.candidatures-offre__tri {
+  display: flex;
+  gap: 8px;
+}
+
+.tri-btn {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: transparent;
+  border: 1px solid var(--color-line);
+  color: var(--color-ink-soft);
+  padding: 7px 12px;
+  border-radius: var(--radius-stamp);
+  cursor: pointer;
+}
+
+.tri-btn--active {
+  background: var(--color-ink);
+  color: var(--color-white);
+  border-color: var(--color-ink);
+}
+
+.candidats-liste {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.candidat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: var(--color-paper-raised);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  color: inherit;
+  transition: box-shadow 0.15s ease, transform 0.1s ease;
+}
+
+.candidat-card:hover {
+  box-shadow: var(--shadow-raised);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.candidat-card__id {
+  margin: 0;
+}
+
+.score-pill {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-tab-teal);
+}
+
+.score-pill--attente {
+  color: var(--color-stamp-amber);
+  font-weight: 400;
+  font-style: italic;
+}

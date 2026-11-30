@@ -1,0 +1,1036 @@
+{
+    "logistic_regression": {
+        "model_used": "logistic_regression",
+        "prediction": {
+            "model": "logistic_regression",
+            "prediction": 1,
+            "probability_no_match": 0.026745319208137053,
+            "probability_match": 0.973254680791863,
+            "is_shortlisted": true
+        },
+        "probability_match": 0.973254680791863,
+        "structured_cv": {
+            "resume_text": "Professional Summary:\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native infrastructures on AWS and Kubernetes.\n\nSkills:\nAWS, Kubernetes, Docker, Terraform, CI/CD Pipelines, Python, Bash, Prometheus, Grafana, Linux Administration, PostgreSQL, Redis, Git, GitHub Actions, Microservices Security\n\nExperience:\n- Architected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n- Migrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n- Engineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to minutes.\n- Implemented comprehensive Prometheus and Grafana observability and alerting dashboards.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\n- AWS Certified Solutions Architect – Professional\n- Certified Kubernetes Administrator (CKA)",
+            "resume_skills": [
+                "AWS",
+                "Kubernetes",
+                "Docker",
+                "Terraform",
+                "CI/CD Pipelines",
+                "Python",
+                "Bash",
+                "Prometheus",
+                "Grafana",
+                "Linux Administration",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "GitHub Actions",
+                "Microservices Security"
+            ],
+            "experience_years": 6.0,
+            "projects": [
+                "Book Recommendation System using Python and Hugging Face."
+            ],
+            "certifications": [
+                "AWS Certified Solutions Architect – Professional",
+                "Certified Kubernetes Administrator (CKA)"
+            ],
+            "education_level": "Bachelors"
+        },
+        "structured_job": {
+            "job_description": "Record and control daily accounting transactions. Process supplier and customer invoices. Monitor accounts payable and accounts receivable. Perform bank reconciliations. Participate in monthly and annual closing activities. Prepare accounting and financial reports. Monitor payments and collections. Prepare financial dashboards and management reports. Analyze financial data and identify discrepancies. Ensure compliance with accounting procedures. Collaborate with the finance department and management.",
+            "required_skills": [
+                "General accounting",
+                "Microsoft Excel",
+                "Accounting software or ERP systems",
+                "Financial analysis and reporting",
+                "Accounting standards and procedures"
+            ],
+            "job_experience_required": 2.0,
+            "job_role": "Accounting and Finance Manager"
+        },
+        "candidate": {
+            "resume_text": "Professional Summary:\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native infrastructures on AWS and Kubernetes.\n\nSkills:\nAWS, Kubernetes, Docker, Terraform, CI/CD Pipelines, Python, Bash, Prometheus, Grafana, Linux Administration, PostgreSQL, Redis, Git, GitHub Actions, Microservices Security\n\nExperience:\n- Architected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n- Migrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n- Engineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to minutes.\n- Implemented comprehensive Prometheus and Grafana observability and alerting dashboards.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\n- AWS Certified Solutions Architect – Professional\n- Certified Kubernetes Administrator (CKA)",
+            "resume_skills": [
+                "AWS",
+                "Kubernetes",
+                "Docker",
+                "Terraform",
+                "CI/CD Pipelines",
+                "Python",
+                "Bash",
+                "Prometheus",
+                "Grafana",
+                "Linux Administration",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "GitHub Actions",
+                "Microservices Security"
+            ],
+            "experience_years": 6.0,
+            "projects": [
+                "Book Recommendation System using Python and Hugging Face."
+            ],
+            "certifications": [
+                "AWS Certified Solutions Architect – Professional",
+                "Certified Kubernetes Administrator (CKA)"
+            ],
+            "education_level": "Bachelors",
+            "job_description": "Record and control daily accounting transactions. Process supplier and customer invoices. Monitor accounts payable and accounts receivable. Perform bank reconciliations. Participate in monthly and annual closing activities. Prepare accounting and financial reports. Monitor payments and collections. Prepare financial dashboards and management reports. Analyze financial data and identify discrepancies. Ensure compliance with accounting procedures. Collaborate with the finance department and management.",
+            "required_skills": [
+                "General accounting",
+                "Microsoft Excel",
+                "Accounting software or ERP systems",
+                "Financial analysis and reporting",
+                "Accounting standards and procedures"
+            ],
+            "job_experience_required": 2.0,
+            "job_role": "Accounting and Finance Manager"
+        },
+        "shap": {
+            "factors": [],
+            "explanation": "**RÉSULTAT DU MODÈLE**\nDécision : MATCH\nScore de matching : 97.3%\n**FACTEURS SHAP**\n**FACTEURS FAVORABLES :**\nAucun facteur notable.\n**FACTEURS DÉFAVORABLES :**\nAucun facteur notable.\n**RÈGLES**\n- Réponds uniquement en français.\n- Utilise uniquement les facteurs fournis.\n- Ne rajoute aucun facteur.\n- Ne parle pas du CV dans son ensemble.\n- Ne fais aucun résumé du candidat.\n- Ne donne aucune recommandation de recrutement.\n- Ne parle pas de fairness.\n- Ne parle pas de biais.\n- Ne parle pas du code.\n- Ne donne pas les valeurs numériques SHAP.\n- Une contribution positive signifie qu'elle a favorisé\nla prédiction dans la direction du MATCH.\n- Une contribution négative signifie qu'elle a défavorisé\nla prédiction dans la direction du MATCH.\nUtilise des phrases courtes et naturelles.\nExemples :\n\"Le niveau de correspondance des compétences\na favorisé la prédiction.\"\n\"L'expérience du candidat est cohérente avec\nl'expérience demandée.\"\n\"L'écart d'expérience a légèrement défavorisé\nla prédiction.\""
+        },
+        "lime": {
+            "factors": [
+                {
+                    "feature": "AWS",
+                    "lime_value": 0.08512334476241941,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "and",
+                    "lime_value": 0.08095579405407022,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Certified",
+                    "lime_value": 0.07465521357652077,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Summary",
+                    "lime_value": 0.05211558031664356,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "IaC",
+                    "lime_value": 0.047396335885145836,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "managed",
+                    "lime_value": 0.04640508436719421,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Terraform",
+                    "lime_value": 0.04293998130536511,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Actions",
+                    "lime_value": 0.037612723901942646,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Hugging",
+                    "lime_value": 0.0372923877378746,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Kubernetes",
+                    "lime_value": -0.0024553061143302176,
+                    "direction": "negative"
+                }
+            ],
+            "explanation": "Voici les facteurs LIME reformulés selon les règles :\n==================================================\nFACTEURS LIME\n==================================================\nTERMES FAVORABLES :\n- AWS : Le terme « AWS » a contribué favorablement à la prédiction.\n- Certified : Le terme « Certified » a influencé localement la prédiction.\n- Summary : Le terme « Summary » a contribué favorablement à la prédiction.\n- IaC : Le terme « IaC » a influencé localement la prédiction.\n- managed : Le terme « managed » a contribué favorablement à la prédiction.\nTERMES DÉFAVORABLES :\n- Kubernetes : Le terme « Kubernetes » a influencé localement la prédiction dans une direction opposée au match."
+        },
+        "languages": {
+            "cv": "en",
+            "job": "en"
+        },
+        "original_cv": "Alexandre Mercer\nSenior DevOps & Cloud Infrastructure Engineer\n📧 alex.mercer@cloudops.io\n📱 +1 (555) 382-9011\n📍 London, UK / Remote\n🔗 linkedin.com/in/alex-mercer-devops\nPROFESSIONAL SUMMARY\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native\ninfrastructures on AWS and Kubernetes. Proven track record in implementing robust CI/CD pipelines, increasing\ndeployment frequency by 200%, and ensuring high availability and system security across enterprise microservices.\nWORK EXPERIENCE\nSenior DevOps Engineer — CloudScale Technologies\nLondon, UK | Jan 2023 – Present\n•\nArchitected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n•\nMigrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n•\nEngineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to\nminutes.\n•\nImplemented comprehensive Prometheus and Grafana observability and alerting dashboards.\nDevOps & Systems Engineer — Nexus Data Solutions\nManchester, UK | Jul 2020 – Dec 2022\n•\nAutomated server provisioning, configuration management, and patching using Ansible and Bash scripts.\n•\nSecured cloud environments through strict IAM policies, network security groups, and automated vulnerability\nscanning.\n•\nCollaborated with development teams to containerize applications using Docker and optimize microservice\ndeployments.\nEDUCATION\nB.Sc. in Computer Science & Network Engineering\nUniversity of Manchester | 2016 – 2020\nTECHNICAL SKILLS\nAWS (Certified Architect)\nKubernetes & Docker\nTerraform / IaC\nCI/CD Pipelines\nPython & Bash\nPrometheus & Grafana\nLinux Administration\nPostgreSQL & Redis\nGit & GitHub Actions\nMicroservices Security\nCERTIFICATIONS\nAWS Certified Solutions Architect – Professional | Certified Kubernetes Administrator (CKA)",
+        "original_job": "\nWe are looking for an Accounting and Finance Manager to join\nour team.\n\nPosition: Accounting and Finance Manager\n\nRequired profile:\n- Bachelor's or Master's degree in Accounting, Finance,\n  Management, or a related field.\n- Minimum 2 years of professional experience in accounting\n  or financial management.\n- Strong knowledge of general accounting.\n- Experience with accounts payable and accounts receivable.\n- Experience preparing bank reconciliations.\n- Knowledge of monthly and annual financial closing procedures.\n- Experience preparing financial statements and reports.\n- Good knowledge of financial analysis and reporting.\n- Advanced knowledge of Microsoft Excel.\n- Experience with accounting software or ERP systems.\n- Good understanding of accounting standards and procedures.\n- Strong analytical and organizational skills.\n- Attention to detail and accuracy.\n- Good communication and teamwork skills.\n\nMain responsibilities:\n- Record and control daily accounting transactions.\n- Process supplier and customer invoices.\n- Monitor accounts payable and accounts receivable.\n- Perform bank reconciliations.\n- Participate in monthly and annual closing activities.\n- Prepare accounting and financial reports.\n- Monitor payments and collections.\n- Prepare financial dashboards and management reports.\n- Analyze financial data and identify discrepancies.\n- Ensure compliance with accounting procedures.\n- Collaborate with the finance department and management.\n",
+        "translated_cv": "Alexandre Mercer\nSenior DevOps & Cloud Infrastructure Engineer\n📧 alex.mercer@cloudops.io\n📱 +1 (555) 382-9011\n📍 London, UK / Remote\n🔗 linkedin.com/in/alex-mercer-devops\nPROFESSIONAL SUMMARY\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native\ninfrastructures on AWS and Kubernetes. Proven track record in implementing robust CI/CD pipelines, increasing\ndeployment frequency by 200%, and ensuring high availability and system security across enterprise microservices.\nWORK EXPERIENCE\nSenior DevOps Engineer — CloudScale Technologies\nLondon, UK | Jan 2023 – Present\n•\nArchitected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n•\nMigrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n•\nEngineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to\nminutes.\n•\nImplemented comprehensive Prometheus and Grafana observability and alerting dashboards.\nDevOps & Systems Engineer — Nexus Data Solutions\nManchester, UK | Jul 2020 – Dec 2022\n•\nAutomated server provisioning, configuration management, and patching using Ansible and Bash scripts.\n•\nSecured cloud environments through strict IAM policies, network security groups, and automated vulnerability\nscanning.\n•\nCollaborated with development teams to containerize applications using Docker and optimize microservice\ndeployments.\nEDUCATION\nB.Sc. in Computer Science & Network Engineering\nUniversity of Manchester | 2016 – 2020\nTECHNICAL SKILLS\nAWS (Certified Architect)\nKubernetes & Docker\nTerraform / IaC\nCI/CD Pipelines\nPython & Bash\nPrometheus & Grafana\nLinux Administration\nPostgreSQL & Redis\nGit & GitHub Actions\nMicroservices Security\nCERTIFICATIONS\nAWS Certified Solutions Architect – Professional | Certified Kubernetes Administrator (CKA)",
+        "translated_job": "\nWe are looking for an Accounting and Finance Manager to join\nour team.\n\nPosition: Accounting and Finance Manager\n\nRequired profile:\n- Bachelor's or Master's degree in Accounting, Finance,\n  Management, or a related field.\n- Minimum 2 years of professional experience in accounting\n  or financial management.\n- Strong knowledge of general accounting.\n- Experience with accounts payable and accounts receivable.\n- Experience preparing bank reconciliations.\n- Knowledge of monthly and annual financial closing procedures.\n- Experience preparing financial statements and reports.\n- Good knowledge of financial analysis and reporting.\n- Advanced knowledge of Microsoft Excel.\n- Experience with accounting software or ERP systems.\n- Good understanding of accounting standards and procedures.\n- Strong analytical and organizational skills.\n- Attention to detail and accuracy.\n- Good communication and teamwork skills.\n\nMain responsibilities:\n- Record and control daily accounting transactions.\n- Process supplier and customer invoices.\n- Monitor accounts payable and accounts receivable.\n- Perform bank reconciliations.\n- Participate in monthly and annual closing activities.\n- Prepare accounting and financial reports.\n- Monitor payments and collections.\n- Prepare financial dashboards and management reports.\n- Analyze financial data and identify discrepancies.\n- Ensure compliance with accounting procedures.\n- Collaborate with the finance department and management.\n"
+    },
+    "random_forest": {
+        "model_used": "random_forest",
+        "prediction": {
+            "model": "random_forest",
+            "prediction": 1,
+            "probability_no_match": 0.215,
+            "probability_match": 0.785,
+            "is_shortlisted": true
+        },
+        "probability_match": 0.785,
+        "structured_cv": {
+            "resume_text": "Professional Summary:\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native infrastructures on AWS and Kubernetes.\n\nSkills:\nAWS, Kubernetes, Docker, Terraform, CI/CD Pipelines, Python, Bash, Prometheus, Grafana, Linux Administration, PostgreSQL, Redis, Git, GitHub Actions, Microservices Security\n\nExperience:\n- Architected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n- Migrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n- Engineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to minutes.\n- Implemented comprehensive Prometheus and Grafana observability and alerting dashboards.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\n- AWS Certified Solutions Architect – Professional\n- Certified Kubernetes Administrator (CKA)",
+            "resume_skills": [
+                "AWS",
+                "Kubernetes",
+                "Docker",
+                "Terraform",
+                "CI/CD Pipelines",
+                "Python",
+                "Bash",
+                "Prometheus",
+                "Grafana",
+                "Linux Administration",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "GitHub Actions",
+                "Microservices Security"
+            ],
+            "experience_years": 6.0,
+            "projects": [
+                "Book Recommendation System using Python and Hugging Face."
+            ],
+            "certifications": [
+                "AWS Certified Solutions Architect – Professional",
+                "Certified Kubernetes Administrator (CKA)"
+            ],
+            "education_level": "Bachelors"
+        },
+        "structured_job": {
+            "job_description": "Record and control daily accounting transactions. Process supplier and customer invoices. Monitor accounts payable and accounts receivable. Perform bank reconciliations. Participate in monthly and annual closing activities. Prepare accounting and financial reports. Monitor payments and collections. Prepare financial dashboards and management reports. Analyze financial data and identify discrepancies. Ensure compliance with accounting procedures. Collaborate with the finance department and management.",
+            "required_skills": [
+                "General accounting",
+                "Microsoft Excel",
+                "Accounting software or ERP systems",
+                "Financial analysis and reporting",
+                "Accounting standards and procedures"
+            ],
+            "job_experience_required": 2.0,
+            "job_role": "Accounting and Finance Manager"
+        },
+        "candidate": {
+            "resume_text": "Professional Summary:\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native infrastructures on AWS and Kubernetes.\n\nSkills:\nAWS, Kubernetes, Docker, Terraform, CI/CD Pipelines, Python, Bash, Prometheus, Grafana, Linux Administration, PostgreSQL, Redis, Git, GitHub Actions, Microservices Security\n\nExperience:\n- Architected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n- Migrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n- Engineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to minutes.\n- Implemented comprehensive Prometheus and Grafana observability and alerting dashboards.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\n- AWS Certified Solutions Architect – Professional\n- Certified Kubernetes Administrator (CKA)",
+            "resume_skills": [
+                "AWS",
+                "Kubernetes",
+                "Docker",
+                "Terraform",
+                "CI/CD Pipelines",
+                "Python",
+                "Bash",
+                "Prometheus",
+                "Grafana",
+                "Linux Administration",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "GitHub Actions",
+                "Microservices Security"
+            ],
+            "experience_years": 6.0,
+            "projects": [
+                "Book Recommendation System using Python and Hugging Face."
+            ],
+            "certifications": [
+                "AWS Certified Solutions Architect – Professional",
+                "Certified Kubernetes Administrator (CKA)"
+            ],
+            "education_level": "Bachelors",
+            "job_description": "Record and control daily accounting transactions. Process supplier and customer invoices. Monitor accounts payable and accounts receivable. Perform bank reconciliations. Participate in monthly and annual closing activities. Prepare accounting and financial reports. Monitor payments and collections. Prepare financial dashboards and management reports. Analyze financial data and identify discrepancies. Ensure compliance with accounting procedures. Collaborate with the finance department and management.",
+            "required_skills": [
+                "General accounting",
+                "Microsoft Excel",
+                "Accounting software or ERP systems",
+                "Financial analysis and reporting",
+                "Accounting standards and procedures"
+            ],
+            "job_experience_required": 2.0,
+            "job_role": "Accounting and Finance Manager"
+        },
+        "shap": {
+            "factors": [
+                {
+                    "feature": "experience_gap",
+                    "shap_value": 0.12502971785541772,
+                    "feature_value": 4.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "experience_years",
+                    "shap_value": 0.07047403399912179,
+                    "feature_value": 6.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "skills_jaccard",
+                    "shap_value": -0.04148797142733511,
+                    "feature_value": 0.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "education_encoded",
+                    "shap_value": -0.02731770910308991,
+                    "feature_value": 1.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "resume_length",
+                    "shap_value": 0.022462701344666103,
+                    "feature_value": 116.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "job_experience_required",
+                    "shap_value": 0.02223366857854289,
+                    "feature_value": 2.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "skills_overlap",
+                    "shap_value": -0.02113867028804429,
+                    "feature_value": 0.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "tfidf_engineer",
+                    "shap_value": -0.011712554716836115,
+                    "feature_value": 0.16967199619591505,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "tfidf_dashboards",
+                    "shap_value": -0.010687742115263904,
+                    "feature_value": 0.26113873478965177,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "tfidf_docker",
+                    "shap_value": 0.005941158410498114,
+                    "feature_value": 0.13837576948495645,
+                    "direction": "positive"
+                }
+            ],
+            "explanation": "**Analyse SHAP**\nLes facteurs SHAP suivants ont contribué à la prédiction MATCH :\n**Facteurs favorables :**\n* L'écart entre l'expérience du candidat et l'expérience demandée a légèrement favorisé la prédiction.\n* L'expérience du candidat est cohérente avec l'expérience demandée.\n* La longueur du contenu du CV a contribué à la prédiction MATCH.\n* L'expérience demandée pour le poste a été bien correspondante aux compétences du candidat.\n* Le terme « docker » présent dans le texte a favorisé la prédiction.\n**Facteurs défavorables :**\n* Le niveau de similarité entre les compétences du candidat et celles demandées a légèrement défavorisé la prédiction.\n* Le niveau de formation utilisé par le modèle n'a pas été optimal pour la prédiction MATCH.\n* Le terme « engineer » présent dans le texte a légèrement défavorisé la prédiction.\n* Le terme « dashboards » présent dans le texte a également défavorisé la prédiction."
+        },
+        "lime": {
+            "factors": [
+                {
+                    "feature": "Engineer",
+                    "lime_value": -0.024963939639167963,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "Implemented",
+                    "lime_value": -0.015529808585380974,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "Docker",
+                    "lime_value": -0.011585837990604093,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "Python",
+                    "lime_value": -0.007887350778624026,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "Kubernetes",
+                    "lime_value": -0.006143813197481605,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "Summary",
+                    "lime_value": 0.005496390999003956,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Actions",
+                    "lime_value": 0.0033339244033594984,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "dashboards",
+                    "lime_value": -0.0030062793735008914,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "reducing",
+                    "lime_value": 0.002896104586273119,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Pipelines",
+                    "lime_value": 0.00247881872476169,
+                    "direction": "positive"
+                }
+            ],
+            "explanation": "**RÉSULTAT DU MODÈLE**\nDécision : MATCH\nScore de matching : 78.5%\n**FACTEURS LIME**\n**TERMES FAVORABLES :**\n* Le terme « Summary » a contribué favorablement à la prédiction.\n* Le terme « Actions » a influencé localement la prédiction.\n* Le terme « reducing » a contribué favorablement à la prédiction.\n* Le terme « Pipelines » a influencé localement la prédiction.\n**TERMES DÉFAVORABLES :**\n* Le terme « Engineer » a influencé localement la prédiction dans une direction opposée au match.\n* Le terme « Implemented » a contribué négativement à la prédiction.\n* Le terme « Docker » a influencé localement la prédiction dans une direction opposée au match.\n* Le terme « Python » a contribué négativement à la prédiction.\n* Le terme « Kubernetes » a influencé localement la prédiction dans une direction opposée au match."
+        },
+        "languages": {
+            "cv": "en",
+            "job": "en"
+        },
+        "original_cv": "Alexandre Mercer\nSenior DevOps & Cloud Infrastructure Engineer\n📧 alex.mercer@cloudops.io\n📱 +1 (555) 382-9011\n📍 London, UK / Remote\n🔗 linkedin.com/in/alex-mercer-devops\nPROFESSIONAL SUMMARY\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native\ninfrastructures on AWS and Kubernetes. Proven track record in implementing robust CI/CD pipelines, increasing\ndeployment frequency by 200%, and ensuring high availability and system security across enterprise microservices.\nWORK EXPERIENCE\nSenior DevOps Engineer — CloudScale Technologies\nLondon, UK | Jan 2023 – Present\n•\nArchitected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n•\nMigrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n•\nEngineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to\nminutes.\n•\nImplemented comprehensive Prometheus and Grafana observability and alerting dashboards.\nDevOps & Systems Engineer — Nexus Data Solutions\nManchester, UK | Jul 2020 – Dec 2022\n•\nAutomated server provisioning, configuration management, and patching using Ansible and Bash scripts.\n•\nSecured cloud environments through strict IAM policies, network security groups, and automated vulnerability\nscanning.\n•\nCollaborated with development teams to containerize applications using Docker and optimize microservice\ndeployments.\nEDUCATION\nB.Sc. in Computer Science & Network Engineering\nUniversity of Manchester | 2016 – 2020\nTECHNICAL SKILLS\nAWS (Certified Architect)\nKubernetes & Docker\nTerraform / IaC\nCI/CD Pipelines\nPython & Bash\nPrometheus & Grafana\nLinux Administration\nPostgreSQL & Redis\nGit & GitHub Actions\nMicroservices Security\nCERTIFICATIONS\nAWS Certified Solutions Architect – Professional | Certified Kubernetes Administrator (CKA)",
+        "original_job": "\nWe are looking for an Accounting and Finance Manager to join\nour team.\n\nPosition: Accounting and Finance Manager\n\nRequired profile:\n- Bachelor's or Master's degree in Accounting, Finance,\n  Management, or a related field.\n- Minimum 2 years of professional experience in accounting\n  or financial management.\n- Strong knowledge of general accounting.\n- Experience with accounts payable and accounts receivable.\n- Experience preparing bank reconciliations.\n- Knowledge of monthly and annual financial closing procedures.\n- Experience preparing financial statements and reports.\n- Good knowledge of financial analysis and reporting.\n- Advanced knowledge of Microsoft Excel.\n- Experience with accounting software or ERP systems.\n- Good understanding of accounting standards and procedures.\n- Strong analytical and organizational skills.\n- Attention to detail and accuracy.\n- Good communication and teamwork skills.\n\nMain responsibilities:\n- Record and control daily accounting transactions.\n- Process supplier and customer invoices.\n- Monitor accounts payable and accounts receivable.\n- Perform bank reconciliations.\n- Participate in monthly and annual closing activities.\n- Prepare accounting and financial reports.\n- Monitor payments and collections.\n- Prepare financial dashboards and management reports.\n- Analyze financial data and identify discrepancies.\n- Ensure compliance with accounting procedures.\n- Collaborate with the finance department and management.\n",
+        "translated_cv": "Alexandre Mercer\nSenior DevOps & Cloud Infrastructure Engineer\n📧 alex.mercer@cloudops.io\n📱 +1 (555) 382-9011\n📍 London, UK / Remote\n🔗 linkedin.com/in/alex-mercer-devops\nPROFESSIONAL SUMMARY\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native\ninfrastructures on AWS and Kubernetes. Proven track record in implementing robust CI/CD pipelines, increasing\ndeployment frequency by 200%, and ensuring high availability and system security across enterprise microservices.\nWORK EXPERIENCE\nSenior DevOps Engineer — CloudScale Technologies\nLondon, UK | Jan 2023 – Present\n•\nArchitected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n•\nMigrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n•\nEngineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to\nminutes.\n•\nImplemented comprehensive Prometheus and Grafana observability and alerting dashboards.\nDevOps & Systems Engineer — Nexus Data Solutions\nManchester, UK | Jul 2020 – Dec 2022\n•\nAutomated server provisioning, configuration management, and patching using Ansible and Bash scripts.\n•\nSecured cloud environments through strict IAM policies, network security groups, and automated vulnerability\nscanning.\n•\nCollaborated with development teams to containerize applications using Docker and optimize microservice\ndeployments.\nEDUCATION\nB.Sc. in Computer Science & Network Engineering\nUniversity of Manchester | 2016 – 2020\nTECHNICAL SKILLS\nAWS (Certified Architect)\nKubernetes & Docker\nTerraform / IaC\nCI/CD Pipelines\nPython & Bash\nPrometheus & Grafana\nLinux Administration\nPostgreSQL & Redis\nGit & GitHub Actions\nMicroservices Security\nCERTIFICATIONS\nAWS Certified Solutions Architect – Professional | Certified Kubernetes Administrator (CKA)",
+        "translated_job": "\nWe are looking for an Accounting and Finance Manager to join\nour team.\n\nPosition: Accounting and Finance Manager\n\nRequired profile:\n- Bachelor's or Master's degree in Accounting, Finance,\n  Management, or a related field.\n- Minimum 2 years of professional experience in accounting\n  or financial management.\n- Strong knowledge of general accounting.\n- Experience with accounts payable and accounts receivable.\n- Experience preparing bank reconciliations.\n- Knowledge of monthly and annual financial closing procedures.\n- Experience preparing financial statements and reports.\n- Good knowledge of financial analysis and reporting.\n- Advanced knowledge of Microsoft Excel.\n- Experience with accounting software or ERP systems.\n- Good understanding of accounting standards and procedures.\n- Strong analytical and organizational skills.\n- Attention to detail and accuracy.\n- Good communication and teamwork skills.\n\nMain responsibilities:\n- Record and control daily accounting transactions.\n- Process supplier and customer invoices.\n- Monitor accounts payable and accounts receivable.\n- Perform bank reconciliations.\n- Participate in monthly and annual closing activities.\n- Prepare accounting and financial reports.\n- Monitor payments and collections.\n- Prepare financial dashboards and management reports.\n- Analyze financial data and identify discrepancies.\n- Ensure compliance with accounting procedures.\n- Collaborate with the finance department and management.\n"
+    },
+    "xgboost": {
+        "model_used": "xgboost",
+        "prediction": {
+            "model": "xgboost",
+            "prediction": 1,
+            "probability_no_match": 0.04012542963027954,
+            "probability_match": 0.9598745703697205,
+            "is_shortlisted": true
+        },
+        "probability_match": 0.9598745703697205,
+        "structured_cv": {
+            "resume_text": "Professional Summary:\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native infrastructures on AWS and Kubernetes.\n\nSkills:\nAWS, Kubernetes, Docker, Terraform, CI/CD Pipelines, Python, Bash, Prometheus, Grafana, Linux Administration, PostgreSQL, Redis, Git, GitHub Actions, Microservices Security\n\nExperience:\n- Architected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n- Migrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n- Engineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to minutes.\n- Implemented comprehensive Prometheus and Grafana observability and alerting dashboards.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\n- AWS Certified Solutions Architect – Professional\n- Certified Kubernetes Administrator (CKA)",
+            "resume_skills": [
+                "AWS",
+                "Kubernetes",
+                "Docker",
+                "Terraform",
+                "CI/CD Pipelines",
+                "Python",
+                "Bash",
+                "Prometheus",
+                "Grafana",
+                "Linux Administration",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "GitHub Actions",
+                "Microservices Security"
+            ],
+            "experience_years": 6.0,
+            "projects": [
+                "Book Recommendation System using Python and Hugging Face."
+            ],
+            "certifications": [
+                "AWS Certified Solutions Architect – Professional",
+                "Certified Kubernetes Administrator (CKA)"
+            ],
+            "education_level": "Bachelors"
+        },
+        "structured_job": {
+            "job_description": "Record and control daily accounting transactions. Process supplier and customer invoices. Monitor accounts payable and accounts receivable. Perform bank reconciliations. Participate in monthly and annual closing activities. Prepare accounting and financial reports. Monitor payments and collections. Prepare financial dashboards and management reports. Analyze financial data and identify discrepancies. Ensure compliance with accounting procedures. Collaborate with the finance department and management.",
+            "required_skills": [
+                "General accounting",
+                "Microsoft Excel",
+                "Accounting software or ERP systems",
+                "Financial analysis and reporting",
+                "Accounting standards and procedures"
+            ],
+            "job_experience_required": 2.0,
+            "job_role": "Accounting and Finance Manager"
+        },
+        "candidate": {
+            "resume_text": "Professional Summary:\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native infrastructures on AWS and Kubernetes.\n\nSkills:\nAWS, Kubernetes, Docker, Terraform, CI/CD Pipelines, Python, Bash, Prometheus, Grafana, Linux Administration, PostgreSQL, Redis, Git, GitHub Actions, Microservices Security\n\nExperience:\n- Architected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n- Migrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n- Engineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to minutes.\n- Implemented comprehensive Prometheus and Grafana observability and alerting dashboards.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\n- AWS Certified Solutions Architect – Professional\n- Certified Kubernetes Administrator (CKA)",
+            "resume_skills": [
+                "AWS",
+                "Kubernetes",
+                "Docker",
+                "Terraform",
+                "CI/CD Pipelines",
+                "Python",
+                "Bash",
+                "Prometheus",
+                "Grafana",
+                "Linux Administration",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "GitHub Actions",
+                "Microservices Security"
+            ],
+            "experience_years": 6.0,
+            "projects": [
+                "Book Recommendation System using Python and Hugging Face."
+            ],
+            "certifications": [
+                "AWS Certified Solutions Architect – Professional",
+                "Certified Kubernetes Administrator (CKA)"
+            ],
+            "education_level": "Bachelors",
+            "job_description": "Record and control daily accounting transactions. Process supplier and customer invoices. Monitor accounts payable and accounts receivable. Perform bank reconciliations. Participate in monthly and annual closing activities. Prepare accounting and financial reports. Monitor payments and collections. Prepare financial dashboards and management reports. Analyze financial data and identify discrepancies. Ensure compliance with accounting procedures. Collaborate with the finance department and management.",
+            "required_skills": [
+                "General accounting",
+                "Microsoft Excel",
+                "Accounting software or ERP systems",
+                "Financial analysis and reporting",
+                "Accounting standards and procedures"
+            ],
+            "job_experience_required": 2.0,
+            "job_role": "Accounting and Finance Manager"
+        },
+        "shap": {
+            "factors": [
+                {
+                    "feature": "experience_gap",
+                    "shap_value": 2.6036455631256104,
+                    "feature_value": 4.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "skills_jaccard",
+                    "shap_value": -1.0022844076156616,
+                    "feature_value": 0.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "education_encoded",
+                    "shap_value": -0.9782088398933411,
+                    "feature_value": 1.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "skills_overlap",
+                    "shap_value": -0.6004016399383545,
+                    "feature_value": 0.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "num_projects",
+                    "shap_value": -0.40789878368377686,
+                    "feature_value": 1.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "tfidf_certifications hiring",
+                    "shap_value": 0.25376003980636597,
+                    "feature_value": 0.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "tfidf_learning",
+                    "shap_value": -0.12110888957977295,
+                    "feature_value": 0.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "job_desc_length",
+                    "shap_value": -0.1134527325630188,
+                    "feature_value": 60.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "tfidf_docker",
+                    "shap_value": 0.11287273466587067,
+                    "feature_value": 0.13837576948495645,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "tfidf_analysis",
+                    "shap_value": 0.10961369425058365,
+                    "feature_value": 0.0,
+                    "direction": "positive"
+                }
+            ],
+            "explanation": "**Analyse SHAP**\nLes facteurs SHAP suivants ont contribué à la prédiction :\n**Facteurs favorables :**\n* L'écart entre l'expérience du candidat et l'expérience demandée a légèrement favorisé la prédiction.\n* Le terme « certifications hiring » présent dans le texte a contribué positivement à la prédiction.\n* Le terme « docker » présent dans le texte a contribué positivement à la prédiction.\n* Le terme « analysis » présent dans le texte a contribué positivement à la prédiction.\n**Facteurs défavorables :**\n* Le niveau de similarité entre les compétences du candidat et celles demandées a légèrement défavorisé la prédiction.\n* Le niveau de formation utilisé par le modèle a défavorisé la prédiction.\n* Le terme « learning » présent dans le texte a contribué négativement à la prédiction.\n* Le nombre de projets du candidat a défavorisé la prédiction."
+        },
+        "lime": {
+            "factors": [
+                {
+                    "feature": "cloud",
+                    "lime_value": 0.017630210031949593,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "AWS",
+                    "lime_value": 0.01644678553581622,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Docker",
+                    "lime_value": 0.013377170511030136,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Kubernetes",
+                    "lime_value": -0.004487760921793867,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "applications",
+                    "lime_value": 0.004064117028254474,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Certifications",
+                    "lime_value": 0.0033067552798277653,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "hours",
+                    "lime_value": 0.002617231821199905,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Pipelines",
+                    "lime_value": 0.002210824002434479,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "uptime",
+                    "lime_value": -0.0007620157270694058,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "enhancing",
+                    "lime_value": 0.0005813697539742544,
+                    "direction": "positive"
+                }
+            ],
+            "explanation": "Voici les facteurs LIME reformulés selon les exigences :\n==================================================\nFACTEURS LIME\n==================================================\nTERMES FAVORABLES :\n- Le terme « cloud » a contribué favorablement à la prédiction.\n- Le terme « AWS » a influencé localement la prédiction.\n- Le terme « Docker » a contribué positivement à la prédiction.\n- Le terme « applications » a influencé localement la prédiction.\n- Les certifications du candidat ont contribué favorablement à la prédiction.\nTERMES DÉFAVORABLES :\n- Le terme « Kubernetes » a influencé localement la prédiction dans une direction opposée au match.\n- Le terme « uptime » a contribué négativement à la prédiction."
+        },
+        "languages": {
+            "cv": "en",
+            "job": "en"
+        },
+        "original_cv": "Alexandre Mercer\nSenior DevOps & Cloud Infrastructure Engineer\n📧 alex.mercer@cloudops.io\n📱 +1 (555) 382-9011\n📍 London, UK / Remote\n🔗 linkedin.com/in/alex-mercer-devops\nPROFESSIONAL SUMMARY\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native\ninfrastructures on AWS and Kubernetes. Proven track record in implementing robust CI/CD pipelines, increasing\ndeployment frequency by 200%, and ensuring high availability and system security across enterprise microservices.\nWORK EXPERIENCE\nSenior DevOps Engineer — CloudScale Technologies\nLondon, UK | Jan 2023 – Present\n•\nArchitected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n•\nMigrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n•\nEngineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to\nminutes.\n•\nImplemented comprehensive Prometheus and Grafana observability and alerting dashboards.\nDevOps & Systems Engineer — Nexus Data Solutions\nManchester, UK | Jul 2020 – Dec 2022\n•\nAutomated server provisioning, configuration management, and patching using Ansible and Bash scripts.\n•\nSecured cloud environments through strict IAM policies, network security groups, and automated vulnerability\nscanning.\n•\nCollaborated with development teams to containerize applications using Docker and optimize microservice\ndeployments.\nEDUCATION\nB.Sc. in Computer Science & Network Engineering\nUniversity of Manchester | 2016 – 2020\nTECHNICAL SKILLS\nAWS (Certified Architect)\nKubernetes & Docker\nTerraform / IaC\nCI/CD Pipelines\nPython & Bash\nPrometheus & Grafana\nLinux Administration\nPostgreSQL & Redis\nGit & GitHub Actions\nMicroservices Security\nCERTIFICATIONS\nAWS Certified Solutions Architect – Professional | Certified Kubernetes Administrator (CKA)",
+        "original_job": "\nWe are looking for an Accounting and Finance Manager to join\nour team.\n\nPosition: Accounting and Finance Manager\n\nRequired profile:\n- Bachelor's or Master's degree in Accounting, Finance,\n  Management, or a related field.\n- Minimum 2 years of professional experience in accounting\n  or financial management.\n- Strong knowledge of general accounting.\n- Experience with accounts payable and accounts receivable.\n- Experience preparing bank reconciliations.\n- Knowledge of monthly and annual financial closing procedures.\n- Experience preparing financial statements and reports.\n- Good knowledge of financial analysis and reporting.\n- Advanced knowledge of Microsoft Excel.\n- Experience with accounting software or ERP systems.\n- Good understanding of accounting standards and procedures.\n- Strong analytical and organizational skills.\n- Attention to detail and accuracy.\n- Good communication and teamwork skills.\n\nMain responsibilities:\n- Record and control daily accounting transactions.\n- Process supplier and customer invoices.\n- Monitor accounts payable and accounts receivable.\n- Perform bank reconciliations.\n- Participate in monthly and annual closing activities.\n- Prepare accounting and financial reports.\n- Monitor payments and collections.\n- Prepare financial dashboards and management reports.\n- Analyze financial data and identify discrepancies.\n- Ensure compliance with accounting procedures.\n- Collaborate with the finance department and management.\n",
+        "translated_cv": "Alexandre Mercer\nSenior DevOps & Cloud Infrastructure Engineer\n📧 alex.mercer@cloudops.io\n📱 +1 (555) 382-9011\n📍 London, UK / Remote\n🔗 linkedin.com/in/alex-mercer-devops\nPROFESSIONAL SUMMARY\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native\ninfrastructures on AWS and Kubernetes. Proven track record in implementing robust CI/CD pipelines, increasing\ndeployment frequency by 200%, and ensuring high availability and system security across enterprise microservices.\nWORK EXPERIENCE\nSenior DevOps Engineer — CloudScale Technologies\nLondon, UK | Jan 2023 – Present\n•\nArchitected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n•\nMigrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n•\nEngineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to\nminutes.\n•\nImplemented comprehensive Prometheus and Grafana observability and alerting dashboards.\nDevOps & Systems Engineer — Nexus Data Solutions\nManchester, UK | Jul 2020 – Dec 2022\n•\nAutomated server provisioning, configuration management, and patching using Ansible and Bash scripts.\n•\nSecured cloud environments through strict IAM policies, network security groups, and automated vulnerability\nscanning.\n•\nCollaborated with development teams to containerize applications using Docker and optimize microservice\ndeployments.\nEDUCATION\nB.Sc. in Computer Science & Network Engineering\nUniversity of Manchester | 2016 – 2020\nTECHNICAL SKILLS\nAWS (Certified Architect)\nKubernetes & Docker\nTerraform / IaC\nCI/CD Pipelines\nPython & Bash\nPrometheus & Grafana\nLinux Administration\nPostgreSQL & Redis\nGit & GitHub Actions\nMicroservices Security\nCERTIFICATIONS\nAWS Certified Solutions Architect – Professional | Certified Kubernetes Administrator (CKA)",
+        "translated_job": "\nWe are looking for an Accounting and Finance Manager to join\nour team.\n\nPosition: Accounting and Finance Manager\n\nRequired profile:\n- Bachelor's or Master's degree in Accounting, Finance,\n  Management, or a related field.\n- Minimum 2 years of professional experience in accounting\n  or financial management.\n- Strong knowledge of general accounting.\n- Experience with accounts payable and accounts receivable.\n- Experience preparing bank reconciliations.\n- Knowledge of monthly and annual financial closing procedures.\n- Experience preparing financial statements and reports.\n- Good knowledge of financial analysis and reporting.\n- Advanced knowledge of Microsoft Excel.\n- Experience with accounting software or ERP systems.\n- Good understanding of accounting standards and procedures.\n- Strong analytical and organizational skills.\n- Attention to detail and accuracy.\n- Good communication and teamwork skills.\n\nMain responsibilities:\n- Record and control daily accounting transactions.\n- Process supplier and customer invoices.\n- Monitor accounts payable and accounts receivable.\n- Perform bank reconciliations.\n- Participate in monthly and annual closing activities.\n- Prepare accounting and financial reports.\n- Monitor payments and collections.\n- Prepare financial dashboards and management reports.\n- Analyze financial data and identify discrepancies.\n- Ensure compliance with accounting procedures.\n- Collaborate with the finance department and management.\n"
+    },
+    "lightgbm": {
+        "model_used": "lightgbm",
+        "prediction": {
+            "model": "lightgbm",
+            "prediction": 1,
+            "probability_no_match": 0.20928502855726383,
+            "probability_match": 0.7907149714427362,
+            "is_shortlisted": true
+        },
+        "probability_match": 0.7907149714427362,
+        "structured_cv": {
+            "resume_text": "Professional Summary:\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native infrastructures on AWS and Kubernetes.\n\nSkills:\nAWS, Kubernetes, Docker, Terraform, CI/CD Pipelines, Python, Bash, Prometheus, Grafana, Linux Administration, PostgreSQL, Redis, Git, GitHub Actions, Microservices Security\n\nExperience:\n- Architected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n- Migrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n- Engineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to minutes.\n- Implemented comprehensive Prometheus and Grafana observability and alerting dashboards.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\n- AWS Certified Solutions Architect – Professional\n- Certified Kubernetes Administrator (CKA)",
+            "resume_skills": [
+                "AWS",
+                "Kubernetes",
+                "Docker",
+                "Terraform",
+                "CI/CD Pipelines",
+                "Python",
+                "Bash",
+                "Prometheus",
+                "Grafana",
+                "Linux Administration",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "GitHub Actions",
+                "Microservices Security"
+            ],
+            "experience_years": 6.0,
+            "projects": [
+                "Book Recommendation System using Python and Hugging Face."
+            ],
+            "certifications": [
+                "AWS Certified Solutions Architect – Professional",
+                "Certified Kubernetes Administrator (CKA)"
+            ],
+            "education_level": "Bachelors"
+        },
+        "structured_job": {
+            "job_description": "Record and control daily accounting transactions. Process supplier and customer invoices. Monitor accounts payable and accounts receivable. Perform bank reconciliations. Participate in monthly and annual closing activities. Prepare accounting and financial reports. Monitor payments and collections. Prepare financial dashboards and management reports. Analyze financial data and identify discrepancies. Ensure compliance with accounting procedures. Collaborate with the finance department and management.",
+            "required_skills": [
+                "General accounting",
+                "Microsoft Excel",
+                "Accounting software or ERP systems",
+                "Financial analysis and reporting",
+                "Accounting standards and procedures"
+            ],
+            "job_experience_required": 2.0,
+            "job_role": "Accounting and Finance Manager"
+        },
+        "candidate": {
+            "resume_text": "Professional Summary:\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native infrastructures on AWS and Kubernetes.\n\nSkills:\nAWS, Kubernetes, Docker, Terraform, CI/CD Pipelines, Python, Bash, Prometheus, Grafana, Linux Administration, PostgreSQL, Redis, Git, GitHub Actions, Microservices Security\n\nExperience:\n- Architected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n- Migrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n- Engineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to minutes.\n- Implemented comprehensive Prometheus and Grafana observability and alerting dashboards.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\n- AWS Certified Solutions Architect – Professional\n- Certified Kubernetes Administrator (CKA)",
+            "resume_skills": [
+                "AWS",
+                "Kubernetes",
+                "Docker",
+                "Terraform",
+                "CI/CD Pipelines",
+                "Python",
+                "Bash",
+                "Prometheus",
+                "Grafana",
+                "Linux Administration",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "GitHub Actions",
+                "Microservices Security"
+            ],
+            "experience_years": 6.0,
+            "projects": [
+                "Book Recommendation System using Python and Hugging Face."
+            ],
+            "certifications": [
+                "AWS Certified Solutions Architect – Professional",
+                "Certified Kubernetes Administrator (CKA)"
+            ],
+            "education_level": "Bachelors",
+            "job_description": "Record and control daily accounting transactions. Process supplier and customer invoices. Monitor accounts payable and accounts receivable. Perform bank reconciliations. Participate in monthly and annual closing activities. Prepare accounting and financial reports. Monitor payments and collections. Prepare financial dashboards and management reports. Analyze financial data and identify discrepancies. Ensure compliance with accounting procedures. Collaborate with the finance department and management.",
+            "required_skills": [
+                "General accounting",
+                "Microsoft Excel",
+                "Accounting software or ERP systems",
+                "Financial analysis and reporting",
+                "Accounting standards and procedures"
+            ],
+            "job_experience_required": 2.0,
+            "job_role": "Accounting and Finance Manager"
+        },
+        "shap": {
+            "factors": [
+                {
+                    "feature": "experience_gap",
+                    "shap_value": 1.9296983196385107,
+                    "feature_value": 4.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "education_encoded",
+                    "shap_value": -1.2562209867847418,
+                    "feature_value": 1.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "skills_jaccard",
+                    "shap_value": -1.2190019938121845,
+                    "feature_value": 0.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "skills_overlap",
+                    "shap_value": -1.1977018920729157,
+                    "feature_value": 0.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "num_projects",
+                    "shap_value": -0.4753834088978108,
+                    "feature_value": 1.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "tfidf_certifications hiring",
+                    "shap_value": 0.23792120426892285,
+                    "feature_value": 0.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "tfidf_flask",
+                    "shap_value": 0.21458649201396324,
+                    "feature_value": 0.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "tfidf_certifications aws",
+                    "shap_value": 0.16823470530477685,
+                    "feature_value": 0.24511006682516992,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "tfidf_docker",
+                    "shap_value": 0.16768733147098336,
+                    "feature_value": 0.13837576948495645,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "tfidf_certification",
+                    "shap_value": -0.16000989119408174,
+                    "feature_value": 0.0,
+                    "direction": "negative"
+                }
+            ],
+            "explanation": "**Analyse SHAP**\nLes facteurs SHAP suivants ont contribué à la prédiction :\n**Facteurs favorables :**\n* L'écart entre l'expérience du candidat et l'expérience demandée a légèrement favorisé la prédiction.\n* Le terme « certifications hiring » présent dans le texte a contribué positivement à la prédiction.\n* Le terme « flask » présent dans le texte a contribué positivement à la prédiction.\n* Le terme « certifications aws » présent dans le texte a contribué positivement à la prédiction.\n* Le terme « docker » présent dans le texte a contribué positivement à la prédiction.\n**Facteurs défavorables :**\n* Le niveau de formation utilisé par le modèle a légèrement défavorisé la prédiction.\n* Le niveau de similarité entre les compétences du candidat et celles demandées a défavorisé la prédiction.\n* Le niveau de correspondance entre les compétences du candidat et celles demandées a défavorisé la prédiction.\n* Le nombre de projets du candidat a légèrement défavorisé la prédiction.\n* Le terme « certification » présent dans le texte a contribué négativement à la prédiction."
+        },
+        "lime": {
+            "factors": [
+                {
+                    "feature": "Docker",
+                    "lime_value": 0.06634013926315646,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "AWS",
+                    "lime_value": 0.024110055017433775,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Actions",
+                    "lime_value": 0.01023593465014457,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Hugging",
+                    "lime_value": 0.009186890207689308,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Results",
+                    "lime_value": 0.009001218361499716,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Engineer",
+                    "lime_value": -0.007137908505630995,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "Skills",
+                    "lime_value": 0.005414226336180712,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Kubernetes",
+                    "lime_value": -0.00477315518874273,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "with",
+                    "lime_value": -0.001176667670444229,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "Administration",
+                    "lime_value": 0.0006378635772541789,
+                    "direction": "positive"
+                }
+            ],
+            "explanation": "Voici les facteurs LIME reformulés selon les règles :\n==================================================\nFACTEURS LIME\n==================================================\nTERMES FAVORABLES :\n- Docker : Le terme « Docker » a contribué favorablement à la prédiction.\n- AWS : Le terme « AWS » a influencé localement la prédiction.\n- Actions : Le terme « Actions » a contribué positivement à la prédiction.\n- Hugging : Le terme « Hugging » a influencé localement la prédiction dans une direction favorables.\n- Results : Le terme « Results » a contribué favorablement à la prédiction.\nTERMES DÉFAVORABLES :\n- Engineer : Le terme « Engineer » a influencé localement la prédiction dans une direction opposée au match.\n- Kubernetes : Le terme « Kubernetes » n'a pas été mentionné dans les termes LIME fournis."
+        },
+        "languages": {
+            "cv": "en",
+            "job": "en"
+        },
+        "original_cv": "Alexandre Mercer\nSenior DevOps & Cloud Infrastructure Engineer\n📧 alex.mercer@cloudops.io\n📱 +1 (555) 382-9011\n📍 London, UK / Remote\n🔗 linkedin.com/in/alex-mercer-devops\nPROFESSIONAL SUMMARY\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native\ninfrastructures on AWS and Kubernetes. Proven track record in implementing robust CI/CD pipelines, increasing\ndeployment frequency by 200%, and ensuring high availability and system security across enterprise microservices.\nWORK EXPERIENCE\nSenior DevOps Engineer — CloudScale Technologies\nLondon, UK | Jan 2023 – Present\n•\nArchitected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n•\nMigrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n•\nEngineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to\nminutes.\n•\nImplemented comprehensive Prometheus and Grafana observability and alerting dashboards.\nDevOps & Systems Engineer — Nexus Data Solutions\nManchester, UK | Jul 2020 – Dec 2022\n•\nAutomated server provisioning, configuration management, and patching using Ansible and Bash scripts.\n•\nSecured cloud environments through strict IAM policies, network security groups, and automated vulnerability\nscanning.\n•\nCollaborated with development teams to containerize applications using Docker and optimize microservice\ndeployments.\nEDUCATION\nB.Sc. in Computer Science & Network Engineering\nUniversity of Manchester | 2016 – 2020\nTECHNICAL SKILLS\nAWS (Certified Architect)\nKubernetes & Docker\nTerraform / IaC\nCI/CD Pipelines\nPython & Bash\nPrometheus & Grafana\nLinux Administration\nPostgreSQL & Redis\nGit & GitHub Actions\nMicroservices Security\nCERTIFICATIONS\nAWS Certified Solutions Architect – Professional | Certified Kubernetes Administrator (CKA)",
+        "original_job": "\nWe are looking for an Accounting and Finance Manager to join\nour team.\n\nPosition: Accounting and Finance Manager\n\nRequired profile:\n- Bachelor's or Master's degree in Accounting, Finance,\n  Management, or a related field.\n- Minimum 2 years of professional experience in accounting\n  or financial management.\n- Strong knowledge of general accounting.\n- Experience with accounts payable and accounts receivable.\n- Experience preparing bank reconciliations.\n- Knowledge of monthly and annual financial closing procedures.\n- Experience preparing financial statements and reports.\n- Good knowledge of financial analysis and reporting.\n- Advanced knowledge of Microsoft Excel.\n- Experience with accounting software or ERP systems.\n- Good understanding of accounting standards and procedures.\n- Strong analytical and organizational skills.\n- Attention to detail and accuracy.\n- Good communication and teamwork skills.\n\nMain responsibilities:\n- Record and control daily accounting transactions.\n- Process supplier and customer invoices.\n- Monitor accounts payable and accounts receivable.\n- Perform bank reconciliations.\n- Participate in monthly and annual closing activities.\n- Prepare accounting and financial reports.\n- Monitor payments and collections.\n- Prepare financial dashboards and management reports.\n- Analyze financial data and identify discrepancies.\n- Ensure compliance with accounting procedures.\n- Collaborate with the finance department and management.\n",
+        "translated_cv": "Alexandre Mercer\nSenior DevOps & Cloud Infrastructure Engineer\n📧 alex.mercer@cloudops.io\n📱 +1 (555) 382-9011\n📍 London, UK / Remote\n🔗 linkedin.com/in/alex-mercer-devops\nPROFESSIONAL SUMMARY\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native\ninfrastructures on AWS and Kubernetes. Proven track record in implementing robust CI/CD pipelines, increasing\ndeployment frequency by 200%, and ensuring high availability and system security across enterprise microservices.\nWORK EXPERIENCE\nSenior DevOps Engineer — CloudScale Technologies\nLondon, UK | Jan 2023 – Present\n•\nArchitected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n•\nMigrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n•\nEngineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to\nminutes.\n•\nImplemented comprehensive Prometheus and Grafana observability and alerting dashboards.\nDevOps & Systems Engineer — Nexus Data Solutions\nManchester, UK | Jul 2020 – Dec 2022\n•\nAutomated server provisioning, configuration management, and patching using Ansible and Bash scripts.\n•\nSecured cloud environments through strict IAM policies, network security groups, and automated vulnerability\nscanning.\n•\nCollaborated with development teams to containerize applications using Docker and optimize microservice\ndeployments.\nEDUCATION\nB.Sc. in Computer Science & Network Engineering\nUniversity of Manchester | 2016 – 2020\nTECHNICAL SKILLS\nAWS (Certified Architect)\nKubernetes & Docker\nTerraform / IaC\nCI/CD Pipelines\nPython & Bash\nPrometheus & Grafana\nLinux Administration\nPostgreSQL & Redis\nGit & GitHub Actions\nMicroservices Security\nCERTIFICATIONS\nAWS Certified Solutions Architect – Professional | Certified Kubernetes Administrator (CKA)",
+        "translated_job": "\nWe are looking for an Accounting and Finance Manager to join\nour team.\n\nPosition: Accounting and Finance Manager\n\nRequired profile:\n- Bachelor's or Master's degree in Accounting, Finance,\n  Management, or a related field.\n- Minimum 2 years of professional experience in accounting\n  or financial management.\n- Strong knowledge of general accounting.\n- Experience with accounts payable and accounts receivable.\n- Experience preparing bank reconciliations.\n- Knowledge of monthly and annual financial closing procedures.\n- Experience preparing financial statements and reports.\n- Good knowledge of financial analysis and reporting.\n- Advanced knowledge of Microsoft Excel.\n- Experience with accounting software or ERP systems.\n- Good understanding of accounting standards and procedures.\n- Strong analytical and organizational skills.\n- Attention to detail and accuracy.\n- Good communication and teamwork skills.\n\nMain responsibilities:\n- Record and control daily accounting transactions.\n- Process supplier and customer invoices.\n- Monitor accounts payable and accounts receivable.\n- Perform bank reconciliations.\n- Participate in monthly and annual closing activities.\n- Prepare accounting and financial reports.\n- Monitor payments and collections.\n- Prepare financial dashboards and management reports.\n- Analyze financial data and identify discrepancies.\n- Ensure compliance with accounting procedures.\n- Collaborate with the finance department and management.\n"
+    },
+    "catboost": {
+        "model_used": "catboost",
+        "prediction": {
+            "model": "catboost",
+            "prediction": 1,
+            "probability_no_match": 0.28001460847407256,
+            "probability_match": 0.7199853915259274,
+            "is_shortlisted": true
+        },
+        "probability_match": 0.7199853915259274,
+        "structured_cv": {
+            "resume_text": "Professional Summary:\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native infrastructures on AWS and Kubernetes.\n\nSkills:\nAWS, Kubernetes, Docker, Terraform, CI/CD Pipelines, Python, Bash, Prometheus, Grafana, Linux Administration, PostgreSQL, Redis, Git, GitHub Actions, Microservices Security\n\nExperience:\n- Architected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n- Migrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n- Engineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to minutes.\n- Implemented comprehensive Prometheus and Grafana observability and alerting dashboards.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\n- AWS Certified Solutions Architect – Professional\n- Certified Kubernetes Administrator (CKA)",
+            "resume_skills": [
+                "AWS",
+                "Kubernetes",
+                "Docker",
+                "Terraform",
+                "CI/CD Pipelines",
+                "Python",
+                "Bash",
+                "Prometheus",
+                "Grafana",
+                "Linux Administration",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "GitHub Actions",
+                "Microservices Security"
+            ],
+            "experience_years": 6.0,
+            "projects": [
+                "Book Recommendation System using Python and Hugging Face."
+            ],
+            "certifications": [
+                "AWS Certified Solutions Architect – Professional",
+                "Certified Kubernetes Administrator (CKA)"
+            ],
+            "education_level": "Bachelors"
+        },
+        "structured_job": {
+            "job_description": "Record and control daily accounting transactions. Process supplier and customer invoices. Monitor accounts payable and accounts receivable. Perform bank reconciliations. Participate in monthly and annual closing activities. Prepare accounting and financial reports. Monitor payments and collections. Prepare financial dashboards and management reports. Analyze financial data and identify discrepancies. Ensure compliance with accounting procedures. Collaborate with the finance department and management.",
+            "required_skills": [
+                "General accounting",
+                "Microsoft Excel",
+                "Accounting software or ERP systems",
+                "Financial analysis and reporting",
+                "Accounting standards and procedures"
+            ],
+            "job_experience_required": 2.0,
+            "job_role": "Accounting and Finance Manager"
+        },
+        "candidate": {
+            "resume_text": "Professional Summary:\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native infrastructures on AWS and Kubernetes.\n\nSkills:\nAWS, Kubernetes, Docker, Terraform, CI/CD Pipelines, Python, Bash, Prometheus, Grafana, Linux Administration, PostgreSQL, Redis, Git, GitHub Actions, Microservices Security\n\nExperience:\n- Architected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n- Migrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n- Engineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to minutes.\n- Implemented comprehensive Prometheus and Grafana observability and alerting dashboards.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\n- AWS Certified Solutions Architect – Professional\n- Certified Kubernetes Administrator (CKA)",
+            "resume_skills": [
+                "AWS",
+                "Kubernetes",
+                "Docker",
+                "Terraform",
+                "CI/CD Pipelines",
+                "Python",
+                "Bash",
+                "Prometheus",
+                "Grafana",
+                "Linux Administration",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "GitHub Actions",
+                "Microservices Security"
+            ],
+            "experience_years": 6.0,
+            "projects": [
+                "Book Recommendation System using Python and Hugging Face."
+            ],
+            "certifications": [
+                "AWS Certified Solutions Architect – Professional",
+                "Certified Kubernetes Administrator (CKA)"
+            ],
+            "education_level": "Bachelors",
+            "job_description": "Record and control daily accounting transactions. Process supplier and customer invoices. Monitor accounts payable and accounts receivable. Perform bank reconciliations. Participate in monthly and annual closing activities. Prepare accounting and financial reports. Monitor payments and collections. Prepare financial dashboards and management reports. Analyze financial data and identify discrepancies. Ensure compliance with accounting procedures. Collaborate with the finance department and management.",
+            "required_skills": [
+                "General accounting",
+                "Microsoft Excel",
+                "Accounting software or ERP systems",
+                "Financial analysis and reporting",
+                "Accounting standards and procedures"
+            ],
+            "job_experience_required": 2.0,
+            "job_role": "Accounting and Finance Manager"
+        },
+        "shap": {
+            "factors": [
+                {
+                    "feature": "experience_gap",
+                    "shap_value": 2.8313835483844154,
+                    "feature_value": 4.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "education_encoded",
+                    "shap_value": -1.2660092345477734,
+                    "feature_value": 1.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "skills_overlap",
+                    "shap_value": -1.209774370008329,
+                    "feature_value": 0.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "skills_jaccard",
+                    "shap_value": -0.8442525212262418,
+                    "feature_value": 0.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "num_projects",
+                    "shap_value": -0.431226121902587,
+                    "feature_value": 1.0,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "resume_length",
+                    "shap_value": 0.3538661701442221,
+                    "feature_value": 116.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "tfidf_cloud",
+                    "shap_value": 0.19961067241924552,
+                    "feature_value": 0.11073526277910983,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "has_certification",
+                    "shap_value": 0.13259284844756153,
+                    "feature_value": 1.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "job_experience_required",
+                    "shap_value": 0.09662486752425929,
+                    "feature_value": 2.0,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "tfidf_kubernetes",
+                    "shap_value": -0.09638160689440965,
+                    "feature_value": 0.3284947957763659,
+                    "direction": "negative"
+                }
+            ],
+            "explanation": "**Analyse SHAP**\nLes facteurs SHAP suivants ont contribué à la prédiction :\n**Facteurs favorables :**\n* L'écart entre l'expérience du candidat et l'expérience demandée a légèrement favorisé la prédiction.\n* La longueur du contenu du CV a contribué positivement à la prédiction.\n* Le terme « cloud » présent dans le texte a favorisé la prédiction.\n* La présence d'une certification dans le CV a contribué positivement à la prédiction.\n* L'expérience demandée pour le poste a été cohérente avec l'expérience du candidat.\n**Facteurs défavorables :**\n* Le niveau de formation utilisé par le modèle a légèrement défavorisé la prédiction.\n* Le terme « kubernetes » présent dans le texte a défavorisé la prédiction."
+        },
+        "lime": {
+            "factors": [
+                {
+                    "feature": "cloud",
+                    "lime_value": 0.06193093651228974,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "as",
+                    "lime_value": 0.02813418234676388,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "and",
+                    "lime_value": 0.025956089594614522,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "native",
+                    "lime_value": 0.023776185315974634,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "DevOps",
+                    "lime_value": 0.014583276321015502,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Docker",
+                    "lime_value": 0.013760065810192599,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "IaC",
+                    "lime_value": 0.011341297090599872,
+                    "direction": "positive"
+                },
+                {
+                    "feature": "Kubernetes",
+                    "lime_value": -0.009306702801442546,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "99",
+                    "lime_value": -0.0006623341770533238,
+                    "direction": "negative"
+                },
+                {
+                    "feature": "service",
+                    "lime_value": 0.00013917692776133292,
+                    "direction": "positive"
+                }
+            ],
+            "explanation": "Voici les facteurs LIME reformulés selon les règles :\n==================================================\nFACTEURS LIME\n==================================================\nTERMES FAVORABLES :\n- Le terme « cloud » a contribué favorablement à la prédiction.\n- Le terme « native » a influencé localement la prédiction.\n- Le terme « DevOps » a contribué positivement à la prédiction.\n- Le terme « Docker » a influencé localement la prédiction.\n- Le terme « IaC » a contribué favorablement à la prédiction.\nTERMES DÉFAVORABLES :\n- Le terme « Kubernetes » a influencé localement la prédiction dans une direction opposée au match."
+        },
+        "languages": {
+            "cv": "en",
+            "job": "en"
+        },
+        "original_cv": "Alexandre Mercer\nSenior DevOps & Cloud Infrastructure Engineer\n📧 alex.mercer@cloudops.io\n📱 +1 (555) 382-9011\n📍 London, UK / Remote\n🔗 linkedin.com/in/alex-mercer-devops\nPROFESSIONAL SUMMARY\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native\ninfrastructures on AWS and Kubernetes. Proven track record in implementing robust CI/CD pipelines, increasing\ndeployment frequency by 200%, and ensuring high availability and system security across enterprise microservices.\nWORK EXPERIENCE\nSenior DevOps Engineer — CloudScale Technologies\nLondon, UK | Jan 2023 – Present\n•\nArchitected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n•\nMigrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n•\nEngineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to\nminutes.\n•\nImplemented comprehensive Prometheus and Grafana observability and alerting dashboards.\nDevOps & Systems Engineer — Nexus Data Solutions\nManchester, UK | Jul 2020 – Dec 2022\n•\nAutomated server provisioning, configuration management, and patching using Ansible and Bash scripts.\n•\nSecured cloud environments through strict IAM policies, network security groups, and automated vulnerability\nscanning.\n•\nCollaborated with development teams to containerize applications using Docker and optimize microservice\ndeployments.\nEDUCATION\nB.Sc. in Computer Science & Network Engineering\nUniversity of Manchester | 2016 – 2020\nTECHNICAL SKILLS\nAWS (Certified Architect)\nKubernetes & Docker\nTerraform / IaC\nCI/CD Pipelines\nPython & Bash\nPrometheus & Grafana\nLinux Administration\nPostgreSQL & Redis\nGit & GitHub Actions\nMicroservices Security\nCERTIFICATIONS\nAWS Certified Solutions Architect – Professional | Certified Kubernetes Administrator (CKA)",
+        "original_job": "\nWe are looking for an Accounting and Finance Manager to join\nour team.\n\nPosition: Accounting and Finance Manager\n\nRequired profile:\n- Bachelor's or Master's degree in Accounting, Finance,\n  Management, or a related field.\n- Minimum 2 years of professional experience in accounting\n  or financial management.\n- Strong knowledge of general accounting.\n- Experience with accounts payable and accounts receivable.\n- Experience preparing bank reconciliations.\n- Knowledge of monthly and annual financial closing procedures.\n- Experience preparing financial statements and reports.\n- Good knowledge of financial analysis and reporting.\n- Advanced knowledge of Microsoft Excel.\n- Experience with accounting software or ERP systems.\n- Good understanding of accounting standards and procedures.\n- Strong analytical and organizational skills.\n- Attention to detail and accuracy.\n- Good communication and teamwork skills.\n\nMain responsibilities:\n- Record and control daily accounting transactions.\n- Process supplier and customer invoices.\n- Monitor accounts payable and accounts receivable.\n- Perform bank reconciliations.\n- Participate in monthly and annual closing activities.\n- Prepare accounting and financial reports.\n- Monitor payments and collections.\n- Prepare financial dashboards and management reports.\n- Analyze financial data and identify discrepancies.\n- Ensure compliance with accounting procedures.\n- Collaborate with the finance department and management.\n",
+        "translated_cv": "Alexandre Mercer\nSenior DevOps & Cloud Infrastructure Engineer\n📧 alex.mercer@cloudops.io\n📱 +1 (555) 382-9011\n📍 London, UK / Remote\n🔗 linkedin.com/in/alex-mercer-devops\nPROFESSIONAL SUMMARY\nResults-driven Senior DevOps Engineer with 6+ years of experience designing, automating, and scaling cloud-native\ninfrastructures on AWS and Kubernetes. Proven track record in implementing robust CI/CD pipelines, increasing\ndeployment frequency by 200%, and ensuring high availability and system security across enterprise microservices.\nWORK EXPERIENCE\nSenior DevOps Engineer — CloudScale Technologies\nLondon, UK | Jan 2023 – Present\n•\nArchitected and managed multi-region AWS infrastructure using Terraform and Infrastructure as Code (IaC).\n•\nMigrated legacy monolith applications into Kubernetes clusters (EKS), enhancing service uptime to 99.99%.\n•\nEngineered automated CI/CD pipelines via GitHub Actions and GitLab CI, reducing release cycles from hours to\nminutes.\n•\nImplemented comprehensive Prometheus and Grafana observability and alerting dashboards.\nDevOps & Systems Engineer — Nexus Data Solutions\nManchester, UK | Jul 2020 – Dec 2022\n•\nAutomated server provisioning, configuration management, and patching using Ansible and Bash scripts.\n•\nSecured cloud environments through strict IAM policies, network security groups, and automated vulnerability\nscanning.\n•\nCollaborated with development teams to containerize applications using Docker and optimize microservice\ndeployments.\nEDUCATION\nB.Sc. in Computer Science & Network Engineering\nUniversity of Manchester | 2016 – 2020\nTECHNICAL SKILLS\nAWS (Certified Architect)\nKubernetes & Docker\nTerraform / IaC\nCI/CD Pipelines\nPython & Bash\nPrometheus & Grafana\nLinux Administration\nPostgreSQL & Redis\nGit & GitHub Actions\nMicroservices Security\nCERTIFICATIONS\nAWS Certified Solutions Architect – Professional | Certified Kubernetes Administrator (CKA)",
+        "translated_job": "\nWe are looking for an Accounting and Finance Manager to join\nour team.\n\nPosition: Accounting and Finance Manager\n\nRequired profile:\n- Bachelor's or Master's degree in Accounting, Finance,\n  Management, or a related field.\n- Minimum 2 years of professional experience in accounting\n  or financial management.\n- Strong knowledge of general accounting.\n- Experience with accounts payable and accounts receivable.\n- Experience preparing bank reconciliations.\n- Knowledge of monthly and annual financial closing procedures.\n- Experience preparing financial statements and reports.\n- Good knowledge of financial analysis and reporting.\n- Advanced knowledge of Microsoft Excel.\n- Experience with accounting software or ERP systems.\n- Good understanding of accounting standards and procedures.\n- Strong analytical and organizational skills.\n- Attention to detail and accuracy.\n- Good communication and teamwork skills.\n\nMain responsibilities:\n- Record and control daily accounting transactions.\n- Process supplier and customer invoices.\n- Monitor accounts payable and accounts receivable.\n- Perform bank reconciliations.\n- Participate in monthly and annual closing activities.\n- Prepare accounting and financial reports.\n- Monitor payments and collections.\n- Prepare financial dashboards and management reports.\n- Analyze financial data and identify discrepancies.\n- Ensure compliance with accounting procedures.\n- Collaborate with the finance department and management.\n"
+    }
+}

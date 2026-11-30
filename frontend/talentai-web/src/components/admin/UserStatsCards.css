@@ -1,0 +1,60 @@
+/* src/pages/admin/components/UserStatsCards.css */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  
+  @media (max-width: 768px) {
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  .stats-card {
+    background: var(--color-paper-raised);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-card);
+    padding: 16px 20px;
+    text-align: center;
+  }
+  
+  .stats-card--loading {
+    opacity: 0.6;
+  }
+  
+  .stats-card__value {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-ink);
+  }
+  
+  .stats-card__label {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--color-ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 2px;
+  }
+  
+  .stats-card--total .stats-card__value {
+    color: var(--color-tab-teal);
+  }
+  
+  .stats-card--active .stats-card__value {
+    color: var(--color-stamp-green);
+  }
+  
+  .stats-card--candidat .stats-card__value {
+    color: #7C3AED;
+  }
+  
+  .stats-card--recruteur .stats-card__value {
+    color: #D97706;
+  }
+  
+  .stats-card--admin .stats-card__value {
+    color: #DC2626;
+  }

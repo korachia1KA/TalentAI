@@ -1,0 +1,144 @@
+/* Navbar.css */
+.navbar {
+  background: var(--color-white, #ffffff);
+  border-bottom: 1px solid var(--color-line, #e5e7eb);
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  height: 68px;
+  padding: 0 24px;         /* ← padding gauche et droit */
+}
+
+/* Marque / Logo */
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;          /* empêche le rétrécissement */
+}
+
+.navbar__brand-text {
+  font-family: var(--font-display), sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--color-ink, #111827);
+  letter-spacing: -0.01em;
+}
+
+.navbar__brand-accent {
+  color: var(--color-brand-blue, #2563eb);
+}
+
+/* Onglets de navigation */
+.navbar__tabs {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex: 1;                 /* prend tout l'espace restant, pousse les boutons à droite */
+  justify-content: center; /* (optionnel) centre les liens entre le logo et les boutons */
+}
+
+.navbar__tab {
+  position: relative;
+  font-family: var(--font-sans, inherit);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-muted, #4b5563);
+  padding: 8px 2px;
+  transition: color 0.15s ease;
+}
+
+.navbar__tab:hover {
+  color: var(--color-ink, #111827);
+  text-decoration: none;
+}
+
+.navbar__tab.active {
+  color: var(--color-brand-blue, #2563eb);
+}
+
+.navbar__tab.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--color-brand-blue, #2563eb);
+  border-radius: 2px;
+}
+
+/* Zone visiteur : S'inscrire / Se connecter */
+.navbar__guest {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-shrink: 0;          /* empêche le rétrécissement */
+  margin-left: auto;       /* pousse le bloc tout à droite */
+}
+
+.navbar__signup {
+  font-family: var(--font-sans, inherit);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-muted, #4b5563);
+  transition: color 0.15s ease;
+}
+
+.navbar__signup:hover {
+  color: var(--color-ink, #111827);
+  text-decoration: none;
+}
+
+.navbar__login-btn {
+  font-family: var(--font-sans, inherit);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-white, #ffffff);
+  background: var(--color-brand-blue, #2563eb);
+  padding: 9px 20px;
+  border-radius: var(--radius-button, 8px);
+  transition: background 0.15s ease;
+}
+
+.navbar__login-btn:hover {
+  background: var(--color-brand-blue-hover, #1d4ed8);
+  text-decoration: none;
+  color: var(--color-white, #ffffff);
+}
+
+/* Zone utilisateur connecté (si utilisée) */
+.navbar__user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.navbar__prenom {
+  font-family: var(--font-sans, inherit);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-muted, #4b5563);
+}
+
+.navbar__logout {
+  font-family: var(--font-sans, inherit);
+  font-size: 13px;
+  font-weight: 500;
+  background: transparent;
+  border: 1px solid var(--color-line, #e5e7eb);
+  color: var(--color-text-muted, #4b5563);
+  padding: 7px 14px;
+  border-radius: var(--radius-button, 8px);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.navbar__logout:hover {
+  border-color: var(--color-stamp-red, #dc2626);
+  color: var(--color-white, #ffffff);
+  background: var(--color-stamp-red, #dc2626);
+}

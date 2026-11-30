@@ -1,0 +1,60 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Java
+target/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Node
+node_modules/
+dist/
+
+# Python virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+*.egg-info/
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large training datasets
+backend/data/training/*.jsonl
+backend/ai-service/data/training/*.jsonl
+
+# Données d'entraînement (très volumineuses)
+backend/data/training/
+backend/ai-service/data/training/
+
+# Modèles et gros fichiers IA
+*.jsonl
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pkl
+*.csv
+
+# Terraform / AWS
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.pem

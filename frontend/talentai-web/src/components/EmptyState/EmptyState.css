@@ -1,0 +1,22 @@
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--color-ink-soft);
+}
+
+.empty-state__mark {
+  font-family: var(--font-display);
+  font-size: 40px;
+  color: var(--color-line);
+  margin-bottom: 8px;
+}
+
+.empty-state h3 {
+  color: var(--color-ink);
+  margin-bottom: 6px;
+}
+
+.empty-state p {
+  margin: 0;
+  font-size: 14px;
+}

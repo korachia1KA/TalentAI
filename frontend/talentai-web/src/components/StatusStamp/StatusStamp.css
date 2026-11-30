@@ -1,0 +1,41 @@
+.stamp {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border: 2px solid currentColor;
+  border-radius: var(--radius-stamp);
+  transform: rotate(var(--stamp-rotation, 0deg));
+  position: relative;
+  background: transparent;
+  white-space: nowrap;
+}
+
+.stamp::before {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  border: 1px solid currentColor;
+  border-radius: 1px;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.stamp--amber {
+  color: var(--color-stamp-amber);
+}
+
+.stamp--teal {
+  color: var(--color-tab-teal);
+}
+
+.stamp--green {
+  color: var(--color-stamp-green);
+}
+
+.stamp--red {
+  color: var(--color-stamp-red);
+}

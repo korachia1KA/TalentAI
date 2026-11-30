@@ -1,0 +1,150 @@
+server:
+  port: 8080
+  compression:
+    enabled: true
+    mime-types: application/json,application/xml,text/html,text/xml,text/plain
+
+spring:
+  application:
+    name: api-gateway
+
+  cloud:
+    gateway:
+      routes:
+        # ========== IDENTITY SERVICE ==========
+        - id: identity-service
+          uri: ${IDENTITY_SERVICE_URL:http://localhost:8081}
+          predicates:
+            - Path=/api/v1/auth/**,/api/v1/users/**,/api/v1/entreprises/**,/api/v1/admin/users/**
+          filters:
+            - StripPrefix=0
+            - name: Retry
+              args:
+                retries: 3
+                statuses: INTERNAL_SERVER_ERROR, SERVICE_UNAVAILABLE
+                methods: GET,POST,PUT,DELETE
+
+        # ========== OFFER SERVICE ==========
+        - id: offer-service
+          uri: ${OFFER_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/v1/offer/**
+          filters:
+            - StripPrefix=0
+
+        # ========== APPLICATION SERVICE ==========
+        - id: application-service
+          uri: ${APPLICATION_SERVICE_URL:http://localhost:8083}
+          predicates:
+            - Path=/api/v1/entretiens/**,/api/v1/candidatures/**
+          filters:
+            - StripPrefix=0
+
+        # ========== FILE SERVICE ==========
+        - id: file-service
+          uri: ${FILE_SERVICE_URL:http://localhost:8084}
+          predicates:
+            - Path=/api/v1/fichiers/**,/api/v1/photos/**,/api/v1/fichiers/serve/**,/api/v1/fichiers/{uuid}/principal,/api/v1/fichiers/{uuid}/par-defaut
+          filters:
+            - StripPrefix=0
+
+        # ========== AI SERVICE ==========
+        - id: ai-service
+          uri: ${AI_SERVICE_URL:http://localhost:8085}
+          predicates:
+            - Path=/api/v1/ai/**
+          filters:
+            - StripPrefix=0
+            - name: Retry
+              args:
+                retries: 2
+                statuses: INTERNAL_SERVER_ERROR, SERVICE_UNAVAILABLE, GATEWAY_TIMEOUT
+                methods: GET,POST,PUT,DELETE
+                backoff:
+                  firstBackoff: 1000
+                  maxBackoff: 5000
+                  factor: 2
+
+        # ========== NOTIFICATION SERVICE ==========
+        - id: notification-service
+          uri: ${NOTIFICATION_SERVICE_URL:http://localhost:8087}
+          predicates:
+            - Path=/api/v1/notifications/**,/api/v1/templates/**,/api/v1/preferences-notification/**,/api/v1/plages-silence/**
+          filters:
+            - StripPrefix=0
+
+        # ========== DASHBOARD SERVICE ==========
+        - id: dashboard-service
+          uri: ${DASHBOARD_SERVICE_URL:http://localhost:8086}
+          predicates:
+            - Path=/api/v1/dashboard/**
+          filters:
+            - StripPrefix=0
+
+        # ========== MESSAGING SERVICE ==========
+        - id: messaging-service
+          uri: ${MESSAGING_SERVICE_URL:http://localhost:8089}
+          predicates:
+            - Path=/api/v1/conversations/**,/api/v1/messages/**
+          filters:
+            - StripPrefix=0
+            - name: Retry
+              args:
+                retries: 2
+                statuses: INTERNAL_SERVER_ERROR, SERVICE_UNAVAILABLE
+                methods: GET,POST,PUT,DELETE,PATCH
+
+        # ========== WEBSOCKET ROUTE (pour la messagerie) ==========
+        - id: messaging-websocket
+          uri: ${MESSAGING_SERVICE_URL:http://localhost:8089}
+          predicates:
+            - Path=/ws/**
+          filters:
+            - StripPrefix=0
+
+
+        - id: ml-service
+          uri: ${ML_SERVICE_URL:http://localhost:8001}
+          predicates:
+            - Path=/api/v1/screen/**,/api/v1/models
+          filters:
+            - StripPrefix=0
+
+      httpclient:
+        connect-timeout: 5000
+        response-timeout: 1600000  # ✅ 10 minutes (600000 millisecondes)
+        pool:
+          max-idle-time: 5000
+          max-life-time: 60000
+          max-connections: 1000
+          acquire-timeout: 5000
+
+# ========== JWT CONFIGURATION ==========
+jwt:
+  secret: dGFsZW50YWktaWRlbnRpdHktc2VydmljZS1zZWNyZXQta2V5LTMyeC1ieXRlcw==
+
+# ========== LOGGING ==========
+logging:
+  level:
+    com.talentai.apigateway: DEBUG
+    org.springframework.cloud.gateway: DEBUG
+    org.springframework.http: DEBUG
+    reactor.netty: INFO
+    io.jsonwebtoken: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} - %msg%n"
+  charset:
+    console: UTF-8
+    file: UTF-8
+
+# ========== MANAGEMENT / ACTUATOR ==========
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+      base-path: /actuator
+  endpoint:
+    health:
+      show-details: always
+      show-components: always

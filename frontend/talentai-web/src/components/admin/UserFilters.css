@@ -1,0 +1,102 @@
+/* src/pages/admin/components/UserFilters.css */
+.user-filters {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .user-filters__search {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .user-filters__input {
+    flex: 1;
+    padding: 10px 16px;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-stamp);
+    font-size: 14px;
+    background: var(--color-paper);
+  }
+  
+  .user-filters__input:focus {
+    border-color: var(--color-tab-teal);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+  }
+  
+  .user-filters__search-btn {
+    padding: 10px 24px;
+    background: var(--color-tab-teal);
+    color: white;
+    border: none;
+    border-radius: var(--radius-stamp);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  
+  .user-filters__search-btn:hover {
+    background: #1d4ed8;
+  }
+  
+  .user-filters__row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: flex-end;
+  }
+  
+  .user-filters__group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .user-filters__group--sort {
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .user-filters__label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-ink-soft);
+  }
+  
+  .user-filters__select {
+    padding: 8px 12px;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-stamp);
+    font-size: 13px;
+    background: var(--color-paper);
+    min-width: 130px;
+  }
+  
+  .user-filters__sort-buttons {
+    display: flex;
+    gap: 6px;
+  }
+  
+  .sort-btn {
+    padding: 6px 14px;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-stamp);
+    background: var(--color-paper);
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  
+  .sort-btn:hover {
+    background: var(--color-paper-raised);
+  }
+  
+  .sort-btn--active {
+    background: var(--color-ink);
+    color: var(--color-white);
+    border-color: var(--color-ink);
+  }

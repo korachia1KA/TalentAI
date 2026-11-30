@@ -1,0 +1,219 @@
+{
+    "model_used": "catboost",
+    "prediction": {
+        "model": "catboost",
+        "prediction": 1,
+        "probability_no_match": 0.0003139344520771692,
+        "probability_match": 0.9996860655479228,
+        "is_shortlisted": true
+    },
+    "probability_match": 0.9996860655479228,
+    "structured_cv": {
+        "resume_text": "Professional Summary:\nA passionate Fullstack developer with 5 years of experience in the design of scalable web applications.\n\nSkills:\nJava, Angular, Node.js, Spring Boot, TypeScript, JavaScript, Python, SQL, PostgreSQL, MySQL, MongoDB, Redis, Git, Docker, Jenkins, Maven, Postman\n\nExperience:\n- Design and development of a SaaS B2B platform used by more than 50,000 users.\n- Backend development with Spring Boot and Hibernate; frontend interface in Angular 16.\n- Implementation of a service-oriented architecture and integration of secure payment flows.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\nNone",
+        "resume_skills": [
+            "Java",
+            "Angular",
+            "Node.js",
+            "Spring Boot",
+            "TypeScript",
+            "JavaScript",
+            "Python",
+            "SQL",
+            "PostgreSQL",
+            "MySQL",
+            "MongoDB",
+            "Redis",
+            "Git",
+            "Docker",
+            "Jenkins",
+            "Maven",
+            "Postman"
+        ],
+        "experience_years": 5.0,
+        "projects": [
+            "Book Recommendation System using Python and Hugging Face."
+        ],
+        "certifications": [],
+        "education_level": "Masters"
+    },
+    "structured_job": {
+        "job_description": "Develop backend applications using Python and FastAPI. Design and consume REST APIs. Work with PostgreSQL databases. Write clean and maintainable code. Collaborate with the development team.",
+        "required_skills": [
+            "Python",
+            "FastAPI",
+            "SQL",
+            "PostgreSQL",
+            "Git",
+            "Docker"
+        ],
+        "job_experience_required": 2.0,
+        "job_role": "Python Developer"
+    },
+    "candidate": {
+        "resume_text": "Professional Summary:\nA passionate Fullstack developer with 5 years of experience in the design of scalable web applications.\n\nSkills:\nJava, Angular, Node.js, Spring Boot, TypeScript, JavaScript, Python, SQL, PostgreSQL, MySQL, MongoDB, Redis, Git, Docker, Jenkins, Maven, Postman\n\nExperience:\n- Design and development of a SaaS B2B platform used by more than 50,000 users.\n- Backend development with Spring Boot and Hibernate; frontend interface in Angular 16.\n- Implementation of a service-oriented architecture and integration of secure payment flows.\n\nProjects:\n- Book Recommendation System using Python and Hugging Face.\n\nCertifications:\nNone",
+        "resume_skills": [
+            "Java",
+            "Angular",
+            "Node.js",
+            "Spring Boot",
+            "TypeScript",
+            "JavaScript",
+            "Python",
+            "SQL",
+            "PostgreSQL",
+            "MySQL",
+            "MongoDB",
+            "Redis",
+            "Git",
+            "Docker",
+            "Jenkins",
+            "Maven",
+            "Postman"
+        ],
+        "experience_years": 5.0,
+        "projects": [
+            "Book Recommendation System using Python and Hugging Face."
+        ],
+        "certifications": [],
+        "education_level": "Masters",
+        "job_description": "Develop backend applications using Python and FastAPI. Design and consume REST APIs. Work with PostgreSQL databases. Write clean and maintainable code. Collaborate with the development team.",
+        "required_skills": [
+            "Python",
+            "FastAPI",
+            "SQL",
+            "PostgreSQL",
+            "Git",
+            "Docker"
+        ],
+        "job_experience_required": 2.0,
+        "job_role": "Python Developer"
+    },
+    "shap": {
+        "factors": [
+            {
+                "feature": "experience_gap",
+                "shap_value": 3.2620032444274494,
+                "feature_value": 3.0,
+                "direction": "positive"
+            },
+            {
+                "feature": "skills_overlap",
+                "shap_value": 2.627137954392926,
+                "feature_value": 0.8333333333333334,
+                "direction": "positive"
+            },
+            {
+                "feature": "education_encoded",
+                "shap_value": 0.8231589533518797,
+                "feature_value": 2.0,
+                "direction": "positive"
+            },
+            {
+                "feature": "skills_jaccard",
+                "shap_value": 0.4265528886778781,
+                "feature_value": 0.2777777777777778,
+                "direction": "positive"
+            },
+            {
+                "feature": "num_projects",
+                "shap_value": -0.4046562194670977,
+                "feature_value": 1.0,
+                "direction": "negative"
+            },
+            {
+                "feature": "resume_length",
+                "shap_value": 0.36386258570790025,
+                "feature_value": 86.0,
+                "direction": "positive"
+            },
+            {
+                "feature": "has_certification",
+                "shap_value": -0.21766042104556646,
+                "feature_value": 0.0,
+                "direction": "negative"
+            },
+            {
+                "feature": "experience_years",
+                "shap_value": 0.08910466180947993,
+                "feature_value": 5.0,
+                "direction": "positive"
+            },
+            {
+                "feature": "job_experience_required",
+                "shap_value": 0.0805601602636919,
+                "feature_value": 2.0,
+                "direction": "positive"
+            },
+            {
+                "feature": "tfidf_certifications hiring",
+                "shap_value": 0.0772200482115958,
+                "feature_value": 0.0,
+                "direction": "positive"
+            }
+        ],
+        "explanation": "Voici les facteurs SHAP reformulés en fonction des règles fournies :\nFACTEURS FAVORABLES :\n- L'écart entre l'expérience du candidat et l'expérience demandée a favorisé la prédiction.\n- Le niveau de correspondance entre les compétences du candidat et celles demandées a contribué à la décision.\n- Le niveau de formation utilisé par le modèle a légèrement aidé la prédiction.\n- Le niveau de similarité entre les compétences du candidat et celles demandées a favorisé la prédiction.\n- La longueur du contenu du CV a contribué à la décision.\nFACTEURS DÉFAVORABLES :\n- Le nombre de projets du candidat a légèrement défavorisé la prédiction.\n- La présence d'une certification dans le CV a nui à la décision."
+    },
+    "lime": {
+        "factors": [
+            {
+                "feature": "developer",
+                "lime_value": 8.967502424726922e-05,
+                "direction": "positive"
+            },
+            {
+                "feature": "B2B",
+                "lime_value": 8.078978095149919e-05,
+                "direction": "positive"
+            },
+            {
+                "feature": "used",
+                "lime_value": 7.32149093190396e-05,
+                "direction": "positive"
+            },
+            {
+                "feature": "the",
+                "lime_value": 6.886731034717465e-05,
+                "direction": "positive"
+            },
+            {
+                "feature": "Maven",
+                "lime_value": 6.577414168388307e-05,
+                "direction": "positive"
+            },
+            {
+                "feature": "Python",
+                "lime_value": 6.322724173056419e-05,
+                "direction": "positive"
+            },
+            {
+                "feature": "a",
+                "lime_value": 5.838663458246812e-05,
+                "direction": "positive"
+            },
+            {
+                "feature": "web",
+                "lime_value": -6.979384972635691e-06,
+                "direction": "negative"
+            },
+            {
+                "feature": "5",
+                "lime_value": 5.993178789751723e-06,
+                "direction": "positive"
+            },
+            {
+                "feature": "Java",
+                "lime_value": -4.844245789332817e-06,
+                "direction": "negative"
+            }
+        ],
+        "explanation": "Voici les facteurs LIME reformulés selon les exigences :\n==================================================\nFACTEURS LIME\n==================================================\nTERMES FAVORABLES :\n- Le terme « developer » a contribué favorablement à la prédiction.\n- Le terme « B2B » a influencé localement la prédiction.\n- Le terme « used » a contribué favorablement à la prédiction.\n- Le terme « Maven » a influencé localement la prédiction.\n- Le terme « Python » a contribué favorablement à la prédiction.\nTERMES DÉFAVORABLES :\n- Le terme « web » a influencé localement la prédiction dans une direction opposée au match.\n- Le terme « Java » a contribué négativement à la prédiction."
+    },
+    "languages": {
+        "cv": "fr",
+        "job": "en"
+    },
+    "original_cv": "Lucas Martin\nDéveloppeur Fullstack Senior (Java / Angular / Node.js)\n📧 lucas.martin@devweb.fr | 📱 +33 7 89 01 23 45 | 📍 Lyon, France | 🔗 linkedin.com/in/lucas-martin-dev\nPROFIL PROFESSIONNEL\nDéveloppeur Fullstack passionné avec 5 années d'expérience dans la conception d'applications web scalables. Expert en écosystème Java/Spring et front-end moderne (Angular, TypeScript). Fortes aptitudes en architecture logicielle et méthodologies agiles.\nEXPÉRIENCE PROFESSIONNELLE\nDéveloppeur Fullstack Senior — WebAgency Lyon\nJanvier 2023 – Présent | Lyon, France\n• Conception et développement d'une plateforme SaaS B2B utilisée par plus de 50 000 utilisateurs.\n• Développement backend avec Spring Boot et Hibernate ; interface frontend en Angular 16.\n• Mise en place d'une architecture orientée services et intégration de flux de paiement sécurisés.\nDéveloppeur Web Fullstack — NovaTech Solutions\nSeptembre 2021 – Décembre 2022 | Grenoble, France\n• Développement d'APIs RESTful performantes sous Node.js et Express.\n• Optimisation des performances des bases de données MongoDB et PostgreSQL.\n• Collaboration étroite avec l'équipe UI/UX et participation aux rituels Scrum.\nFORMATION\nMaster en Informatique et Ingénierie du Logiciel\nUniversité Claude Bernard Lyon 1 | 2019 – 2021\nCOMPÉTENCES TECHNIQUES\n• Langages : Java, TypeScript, JavaScript, Python, SQL\n• Backend : Spring Boot, Node.js, Express, Hibernate, JPA\n• Frontend : Angular, React, HTML5, CSS3, Tailwind CSS\n• Bases de données : PostgreSQL, MySQL, MongoDB, Redis\n• Outils : Git, Docker, Jenkins, Maven, Postman",
+    "original_job": "\nWe are looking for a Python Developer.\n\nRequirements:\n- Python\n- FastAPI\n- REST API\n- SQL\n- PostgreSQL\n- Git\n- Docker\n\nThe candidate should have at least 2 years of experience\nin software development.\n\nResponsibilities:\n- Develop backend applications using Python and FastAPI.\n- Design and consume REST APIs.\n- Work with PostgreSQL databases.\n- Write clean and maintainable code.\n- Collaborate with the development team.\n",
+    "translated_cv": "Lucas Martin\nDéveloppeur Fullstack Senior (Java / Angular / Node.js)\n📧 lucas.martin@devweb.fr | 📱 +33 7 89 01 23 45 | 📍 Lyon, France | 🔗 linkedin.com/in/lucas-martin-dev\nVOCATIONAL PROFILE\nA passionate Fullstack developer with 5 years of experience in the design of scalable web applications. Expert in Java/Spring ecosystem and modern front-end (Angular, TypeScript). Strong software architecture skills and agile methodologies.\nPROFESSIONAL EXPERIENCE\nFullstack Senior Developer — WebAgency Lyon\nJanuary 2023 – Present at Lyon, France\n- Design and development of a SaaS B2B platform used by more than 50,000 users.\n- Backend development with Spring Boot and Hibernate; frontend interface in Angular 16.\n- Implementation of a service-oriented architecture and integration of secure payment flows.\nFullstack Web Developer — NovaTech Solutions\nSeptember 2021 – December 2022 - Grenoble, France\n- Development of RESTful APIs performing under Node.js and Express.\n- Optimizing the performance of MongoDB and PostgreSQL databases.\n- Close collaboration with the UI/UX team and participation in Scrum rituals.\nTRAINING\nMaster in Computer Science and Software Engineering\nClaude Bernard Lyon University 1 – 2021\nTECHNICAL SKILLS\n- Langages : Java, TypeScript, JavaScript, Python, SQL\n- Backend : Spring Boot, Node.js, Express, Hibernate, JPA\n- Frontend : Angular, React, HTML5, CSS3, Tailwind CSS\n- Bases de données : PostgreSQL, MySQL, MongoDB, Redis\n- Outils : Git, Docker, Jenkins, Maven, Postman",
+    "translated_job": "\nWe are looking for a Python Developer.\n\nRequirements:\n- Python\n- FastAPI\n- REST API\n- SQL\n- PostgreSQL\n- Git\n- Docker\n\nThe candidate should have at least 2 years of experience\nin software development.\n\nResponsibilities:\n- Develop backend applications using Python and FastAPI.\n- Design and consume REST APIs.\n- Work with PostgreSQL databases.\n- Write clean and maintainable code.\n- Collaborate with the development team.\n"
+}

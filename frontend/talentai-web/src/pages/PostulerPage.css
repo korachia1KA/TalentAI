@@ -1,0 +1,82 @@
+.postuler-page {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.postuler-fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.postuler-fieldset legend {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  padding: 0;
+}
+
+.radio-option {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  font-weight: 400;
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+.radio-option input[type='radio'] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-tab-teal);
+}
+
+.postuler-file, .postuler-textarea {
+  margin-top: 6px;
+  margin-left: 26px;
+}
+
+.postuler-textarea {
+  width: calc(100% - 26px);
+  font-family: var(--font-body);
+  resize: vertical;
+}
+
+.postuler-actions {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.postuler-erreur {
+  color: var(--color-stamp-red);
+  font-size: 13px;
+  margin: 0;
+}
+
+.postuler-succes {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.postuler-succes__stamp {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-stamp-green);
+  border: 2px solid var(--color-stamp-green);
+  border-radius: var(--radius-stamp);
+  padding: 10px 20px;
+  transform: rotate(-2deg);
+  margin-bottom: 16px;
+}
