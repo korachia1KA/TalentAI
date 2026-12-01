@@ -1,4 +1,30 @@
+# TalentAI : stack complète (PostgreSQL, Kafka, 9 microservices)
+# Prérequis : mvn clean package -DskipTests dans backend/ (les Dockerfile copient target/*.jar)
+# Secrets : copier .env.example en .env et remplir les valeurs (.env est dans le .gitignore)
+
+x-java-env: &java-env
+  SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER:-postgres}
+  SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+  SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:29092
+  JAVA_TOOL_OPTIONS: "-Xmx256m"
+
+x-jwt-env: &jwt-env
+  JWT_SECRET: ${JWT_SECRET}
+  APP_JWT_SECRET: ${JWT_SECRET}
+  APPLICATION_SECURITY_JWT_SECRETKEY: ${JWT_SECRET}
+
+x-java-service: &java-service
+  restart: unless-stopped
+  mem_limit: 512m
+  depends_on:
+    postgres:
+      condition: service_healthy
+    kafka:
+      condition: service_started
+
 services:
+
+  # ============ Infrastructure ============
 
   postgres:
     image: pgvector/pgvector:pg16
@@ -6,18 +32,24 @@ services:
     restart: unless-stopped
     mem_limit: 512m
     environment:
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
       POSTGRES_DB: postgres
     ports:
       - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
       - ./docker/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
 
   zookeeper:
-    image: confluentinc/cp-zookeeper:latest
+    image: confluentinc/cp-zookeeper:6.2.0
     container_name: talentai-zookeeper
+    restart: unless-stopped
     mem_limit: 256m
     environment:
       ZOOKEEPER_CLIENT_PORT: 2181
@@ -27,18 +59,160 @@ services:
   kafka:
     image: confluentinc/cp-kafka:6.2.0
     container_name: talentai-kafka
-    mem_limit: 512m
+    restart: unless-stopped
+    mem_limit: 768m
     depends_on:
       - zookeeper
     environment:
       KAFKA_BROKER_ID: 1
       KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
-      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:29092,PLAINTEXT_HOST://0.0.0.0:9092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:29092,PLAINTEXT_HOST://localhost:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
       KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
       KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
     ports:
       - "9092:9092"
 
+  # Optionnel (modèles IA, très gourmand) : docker compose --profile ai up -d
+  ollama:
+    image: ollama/ollama:latest
+    container_name: talentai-ollama
+    profiles: ["ai"]
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+
+  # ============ Microservices ============
+
+  api-gateway:
+    <<: *java-service
+    build: ./backend/api-gateway
+    container_name: talentai-api-gateway
+    ports:
+      - "8080:8080"
+    environment:
+      <<: [*java-env, *jwt-env]
+      IDENTITY_SERVICE_URL: http://identity-service:8081
+      OFFER_SERVICE_URL: http://offer-service:8082
+      APPLICATION_SERVICE_URL: http://application-service:8083
+      FILE_SERVICE_URL: http://file-service:8084
+      AI_SERVICE_URL: http://ai-service:8085
+      DASHBOARD_SERVICE_URL: http://dashboard-service:8086
+      NOTIFICATION_SERVICE_URL: http://notification-service:8087
+      MESSAGING_SERVICE_URL: http://messaging-service:8089
+
+  identity-service:
+    <<: *java-service
+    build: ./backend/identity-service
+    container_name: talentai-identity-service
+    ports:
+      - "8081:8081"
+    environment:
+      <<: [*java-env, *jwt-env]
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/identity_db
+      SERVICES_FILESERVICE_URL: http://file-service:8084
+
+  offer-service:
+    <<: *java-service
+    build: ./backend/offer-service
+    container_name: talentai-offer-service
+    ports:
+      - "8082:8082"
+    environment:
+      <<: [*java-env, *jwt-env]
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/offer_db
+
+  application-service:
+    <<: *java-service
+    build: ./backend/application-service
+    container_name: talentai-application-service
+    ports:
+      - "8083:8083"
+    environment:
+      <<: [*java-env, *jwt-env]
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/application_db
+
+  file-service:
+    <<: *java-service
+    build: ./backend/file-service
+    container_name: talentai-file-service
+    ports:
+      - "8084:8084"
+    environment:
+      <<: *java-env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/file_db
+      STORAGE_LOCATION: /uploads
+      USE_IMGBB: ${USE_IMGBB:-true}
+      IMGBB_API_KEY: ${IMGBB_API_KEY:-}
+    volumes:
+      - uploads_data:/uploads
+
+  ai-service:
+    <<: *java-service
+    mem_limit: 768m
+    build: ./backend/ai-service
+    container_name: talentai-ai-service
+    ports:
+      - "8085:8085"
+    environment:
+      <<: *java-env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/ai_db
+      OLLAMA_HOST: http://ollama:11434
+      FILE_SERVICE_URL: http://file-service:8084
+      STORAGE_LOCATION: /tmp/uploads
+
+  dashboard-service:
+    <<: *java-service
+    build: ./backend/dashboard-service
+    container_name: talentai-dashboard-service
+    ports:
+      - "8086:8086"
+    environment:
+      <<: *java-env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/dashboard_db
+
+  notification-service:
+    <<: *java-service
+    build: ./backend/notification-service
+    container_name: talentai-notification-service
+    ports:
+      - "8087:8087"
+    environment:
+      <<: *java-env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/notification_db
+      SERVICES_IDENTITYSERVICE_URL: http://identity-service:8081
+      MAIL_USERNAME: ${MAIL_USERNAME:-}
+      MAIL_PASSWORD: ${MAIL_PASSWORD:-}
+
+  messaging-service:
+    <<: *java-service
+    build: ./backend/messaging-service
+    container_name: talentai-messaging-service
+    ports:
+      - "8089:8089"
+    environment:
+      <<: [*java-env, *jwt-env]
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/messaging_db
+      SERVICES_FILESERVICE_URL: http://file-service:8084
+      SERVICES_IDENTITYSERVICE_URL: http://identity-service:8081
+
+  frontend:
+    build:
+      context: ./frontend/talentai-web
+      args:
+        VITE_API_URL: http://localhost:8080
+    container_name: talentai-frontend
+    restart: unless-stopped
+    mem_limit: 128m
+    ports:
+      - "5173:80"
+    depends_on:
+      - api-gateway
 
 volumes:
   postgres_data:
+  uploads_data:
+  ollama_data:
