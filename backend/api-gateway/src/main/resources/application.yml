@@ -121,7 +121,7 @@ spring:
 
 # ========== JWT CONFIGURATION ==========
 jwt:
-  secret: dGFsZW50YWktaWRlbnRpdHktc2VydmljZS1zZWNyZXQta2V5LTMyeC1ieXRlcw==
+  secret: ${JWT_SECRET}
 
 # ========== LOGGING ==========
 logging:

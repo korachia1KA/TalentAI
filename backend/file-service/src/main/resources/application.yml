@@ -71,7 +71,7 @@ storage:
 # ImgBB Configuration
 imgbb:
   api:
-    key: ${IMGBB_API_KEY:03d5fdc31dbe8d90d42aa859813c8a07}
+    key: ${IMGBB_API_KEY:}
     url: https://api.imgbb.com/1/upload
     expiration: 3600
 
